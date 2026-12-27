@@ -264,6 +264,22 @@
     "sha256": "e0ec2c3cc5e7d13e1581b87df5ef3bfc8aeed5320a9e4199ee1fb48210c3fbca"
   },
   {
+    "file": "fdroid-design.json.gz",
+    "sha256": "47f23aea08c1e8e1a7e7af1ec271dad1d0ac7e04fd4d42929f2c47026f24e833"
+  },
+  {
+    "file": "fdroid-development.json.gz",
+    "sha256": "d7db15b817dda3a47e0245b2e5fa307915b1dd5c141a7303162b4c56ec582b17"
+  },
+  {
+    "file": "fdroid-mobile.json.gz",
+    "sha256": "e79157aff37a9a9eaa84049f84e5fe674046bc789c3407530079e0663a7b628b"
+  },
+  {
+    "file": "fdroid-security.json.gz",
+    "sha256": "843d9015cdc8e2c78f365f9e21cae69dd99668a51bae2da3535a890349ed81bc"
+  },
+  {
     "file": "godot-design.json.gz",
     "sha256": "35167532b371443b55115bfdbae45512a5d8dc64ee3a74de88c27dacfd26ee28"
   },
