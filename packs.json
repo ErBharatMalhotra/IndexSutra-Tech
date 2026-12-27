@@ -1,0 +1,410 @@
+[
+  {
+    "file": "apisguru-ai.json.gz",
+    "sha256": "c972457be28f68f167af776f322e89b7d4acea5aa040a7fb47c8cb218326838f"
+  },
+  {
+    "file": "apisguru-business.json.gz",
+    "sha256": "1c050ad3fb6d9caf2b0efdb1511b2411fc97159866c2f7ef7d31a202474a0d1f"
+  },
+  {
+    "file": "apisguru-data.json.gz",
+    "sha256": "d34268232dff608c82613ee7913c14115ae40d033f2cdcabd14d4db8a9f1c579"
+  },
+  {
+    "file": "apisguru-development.json.gz",
+    "sha256": "8dae69fd890ea5388fb90a04b166b6f32db4f249cd4c78b614e1bd47b1940163"
+  },
+  {
+    "file": "apisguru-finance.json.gz",
+    "sha256": "5c6fa65c59a6d66adae82268ac25a8716bff403bc6314f59352413cbfc5a10ca"
+  },
+  {
+    "file": "apisguru-infrastructure.json.gz",
+    "sha256": "a84f8973463e6c39147984447c642c0e5c91f8d6c25b78820c83a23262b65234"
+  },
+  {
+    "file": "apisguru-mobile.json.gz",
+    "sha256": "2b5d2f30f8842e53ce7f4aa95981e2d8e8bd45bfbdd07e8481e77cf40a7fd531"
+  },
+  {
+    "file": "apisguru-productivity.json.gz",
+    "sha256": "c35d524117dc195b315ee0eb2d72787c37ded34e6418fd238b003ede7c870683"
+  },
+  {
+    "file": "apisguru-security.json.gz",
+    "sha256": "40b7eaa3ad9a6daf05c60b4ae743fec4a239457b200e6e8f4ec971d8a5c9035c"
+  },
+  {
+    "file": "brew-ai.json.gz",
+    "sha256": "090fb5cf5ea845ec05aa75a03260d77dc1eec2fbead603c8506eee7c6e17e139"
+  },
+  {
+    "file": "brew-data.json.gz",
+    "sha256": "cabdecf4f39b0cc7e4666cd6a76355b04e539a1bdd7e31f9e7a30a2ba1009d3a"
+  },
+  {
+    "file": "brew-design.json.gz",
+    "sha256": "1be8c1c879c564565dfc4c2ca93b0028b829bbcd7d72d493a3b04b6634fbe8f3"
+  },
+  {
+    "file": "brew-development.json.gz",
+    "sha256": "3c53c4c44e92968797b45687f0f31f5e6fa2b174b668198fca630e8779e2f795"
+  },
+  {
+    "file": "brew-finance.json.gz",
+    "sha256": "5d1055c189cc1a49c2f7bfd6acd59cbd2815fe66d0a13c21ec18d33129a6d1a2"
+  },
+  {
+    "file": "brew-gaming.json.gz",
+    "sha256": "2eea0b86edb2a5252be663286a11c9711711b43a4cdb6199040daf16e0f82a50"
+  },
+  {
+    "file": "brew-infrastructure.json.gz",
+    "sha256": "1474603a511d12c3ce23b1e0a517332261416b4f7fff47a2803ff1a3c030ac09"
+  },
+  {
+    "file": "brew-mobile.json.gz",
+    "sha256": "8bc8c40c282c048259daffb7cd415bac1d4fdc4d1eddccd8a3961047ae77647a"
+  },
+  {
+    "file": "brew-productivity.json.gz",
+    "sha256": "2b340c8d90ff53a3055fce57ffc6e51ebc2c81a4573904219f7dd2a35eb63318"
+  },
+  {
+    "file": "brew-security.json.gz",
+    "sha256": "2060a084dc1b7985adcdd28ff4845c77e7488f657dfeda1c1c437dae970ac3b0"
+  },
+  {
+    "file": "canada-business.json.gz",
+    "sha256": "c949c86ec87dd377ed36c6ce4dfef490f33177e36acf58d47e96fef8bfe313cd"
+  },
+  {
+    "file": "canada-data.json.gz",
+    "sha256": "125637909cb7b68311f1368048ac9cf1a9ae24951d50b91b8cc2f2c5a1105cd1"
+  },
+  {
+    "file": "canada-finance.json.gz",
+    "sha256": "3e0bd908cceeaaa1db0f0cacddcb73a9e343ccf31b8fa38545a8bca54bd5b7a9"
+  },
+  {
+    "file": "canada-infrastructure.json.gz",
+    "sha256": "b9d3a92070d659aeca3224639c4d448b536058e84685e78a05b3f457f50ee361"
+  },
+  {
+    "file": "debian-ai.json.gz",
+    "sha256": "f82b7f9b810ce9fc63490cf81bcb4598e5f9931dd09ecd0b9745a7e14df2fd0c"
+  },
+  {
+    "file": "debian-data.json.gz",
+    "sha256": "9d4327648e90ca993a4c208311b92f5e04f44d45e3e2a2d690ba0998dc9c4e50"
+  },
+  {
+    "file": "debian-design.json.gz",
+    "sha256": "45acce698c22152e7fb74bab9976ea8bf03c9fe4b511024510b0c34a954f860e"
+  },
+  {
+    "file": "debian-development.json.gz",
+    "sha256": "4a4d574e6a63e2bf4e92a9568c7f3bbe2dc367e59d836cea534aa1777c0e5333"
+  },
+  {
+    "file": "debian-gaming.json.gz",
+    "sha256": "6785f575d5fed9b0050f476cf24fb64f8340e27ff34701fe119fd9436903a39e"
+  },
+  {
+    "file": "debian-infrastructure.json.gz",
+    "sha256": "9dadf7c287e0ae85f7170954fd4ede1eba8598f9c61ec3917aa8f1cbc54d0310"
+  },
+  {
+    "file": "debian-mobile.json.gz",
+    "sha256": "19d93b8235eafee002ae7327285ed5c803ff35915a08771cd37cac8098c28bc0"
+  },
+  {
+    "file": "debian-productivity.json.gz",
+    "sha256": "8793f9e65e7f2b703502cde7c4781c9b44744a69e61ea567eb9eb936b96e93ee"
+  },
+  {
+    "file": "debian-security.json.gz",
+    "sha256": "05e2d10a9221393b323535e41f70635dd5bb031e56ef825e5148fbf6b874ad18"
+  },
+  {
+    "file": "doajjournal-ai.json.gz",
+    "sha256": "041ea08ff3a7b27d97050ea20644782dc2a4550f32afdac79371c9e391282a4e"
+  },
+  {
+    "file": "doajjournal-business.json.gz",
+    "sha256": "3299c411cf1b96b65e86e46a2a58a736068e6fcc292ce3f48e6c6e0e5549d684"
+  },
+  {
+    "file": "doajjournal-data.json.gz",
+    "sha256": "be89d024488de9195d55c11b7bc75255aa373fd8ec17a52775a6d3edaba83d89"
+  },
+  {
+    "file": "doajjournal-design.json.gz",
+    "sha256": "4c4d4eab431372a79b8f3ee0cdd086efeb08f1cecff99612a8b2eaf1f30790aa"
+  },
+  {
+    "file": "doajjournal-development.json.gz",
+    "sha256": "08ae0e66131505bf1d6a2e366b2491b947da4f3f645bcddd26d89d9308738454"
+  },
+  {
+    "file": "doajjournal-finance.json.gz",
+    "sha256": "5d4dce9c003ac2c9a96266dcd73134642aae8a0de0ffafef58271ce3a5cdeefc"
+  },
+  {
+    "file": "doajjournal-infrastructure.json.gz",
+    "sha256": "c0bda6a3cd41507f20c17bea9689c4f890aaf7025ac785782d239b166a212956"
+  },
+  {
+    "file": "doajjournal-mobile.json.gz",
+    "sha256": "d550c96ce3c881fc9ae1852d08be6fce9d5fe3f13c0eaaedf25cee240dbb3d1c"
+  },
+  {
+    "file": "doajjournal-productivity.json.gz",
+    "sha256": "35f42da255890028a57189b03658c229bc6bfcd981908c8b9196ee40bdac3c0b"
+  },
+  {
+    "file": "doajjournal-security.json.gz",
+    "sha256": "e0ec2c3cc5e7d13e1581b87df5ef3bfc8aeed5320a9e4199ee1fb48210c3fbca"
+  },
+  {
+    "file": "ietf-rfc-data.json.gz",
+    "sha256": "d529a261067a23ba90f2b138a08d622ce6c06b6d57d7959829b6f94443577c04"
+  },
+  {
+    "file": "ietf-rfc-development.json.gz",
+    "sha256": "fa5e17b9b6c8823562869c62caf5c9c2eb789f9815fb772b1d711978116e3577"
+  },
+  {
+    "file": "ietf-rfc-infrastructure.json.gz",
+    "sha256": "00cf87102917fb5037a056c6b5b7c63d4a39575635d165833153d0554db5b392"
+  },
+  {
+    "file": "ietf-rfc-mobile.json.gz",
+    "sha256": "94ec2c05bbbabc4e1b4113e3f3870af133bec5264fb2fb089f818f7ee31b41e0"
+  },
+  {
+    "file": "ietf-rfc-security.json.gz",
+    "sha256": "f51c7ee70a11c89c4be8f363e5763986d10471138f65f4e8b97eeccbd0951896"
+  },
+  {
+    "file": "nvd-2002.json.gz",
+    "sha256": "46c26981f48852f5ced515a31bfd3abeebdcec9c0c781dd3fb356c5f5d4776e5"
+  },
+  {
+    "file": "nvd-2003.json.gz",
+    "sha256": "f77116c399273b6337d9691789104fe6b3285abb9729ea4db31ede71998a2664"
+  },
+  {
+    "file": "nvd-2004.json.gz",
+    "sha256": "1cea9129b9f7264ebea124ba4de30965803bf19ec4084644ae430927afea4a67"
+  },
+  {
+    "file": "nvd-2005.json.gz",
+    "sha256": "44537e328637a628df5879b6865ba1e52974d281c5cf0d636d4b8c37daed7b56"
+  },
+  {
+    "file": "nvd-2006.json.gz",
+    "sha256": "0c37ebf8830e5945b5b3f3e61f188fdf8ccaea1ca9118e5ef18671d7550a59c9"
+  },
+  {
+    "file": "nvd-2007.json.gz",
+    "sha256": "8c98bc93af226032882e9e3f43a53295ff1a2cd64f4353e139447b8f76022dbf"
+  },
+  {
+    "file": "nvd-2008.json.gz",
+    "sha256": "d5159c15957969d1e54ac0b7918441b68d14b254666bec2692baf40e93dd2b72"
+  },
+  {
+    "file": "nvd-2009.json.gz",
+    "sha256": "08849873ed1fb540f782ef2386de4e9c9e815ee5c9548a0a6917f9cbb3231b69"
+  },
+  {
+    "file": "nvd-2010.json.gz",
+    "sha256": "a4ceb083c148afbe1e8cd451e81798bf2303594ea5fbd482fa18aa48a5a54dfc"
+  },
+  {
+    "file": "nvd-2011.json.gz",
+    "sha256": "a25319ad1f9a94b9e70eb6492dcb82e3c6a0b2e40d91c8751372fb81828b7e84"
+  },
+  {
+    "file": "nvd-2012.json.gz",
+    "sha256": "16ecb4ab3620696e2f300cda591ff041e0221604181aeba122ccad3a8d6e9cf8"
+  },
+  {
+    "file": "nvd-2013.json.gz",
+    "sha256": "230330315dbc80a64f6a32d5fdb4f21bba6fd2e4dac7572e199b248ff04d73d8"
+  },
+  {
+    "file": "nvd-2014.json.gz",
+    "sha256": "7a521597b8fd5794b1bc1787e8d929813d18f3a15c107e241a843ce8be725dd6"
+  },
+  {
+    "file": "nvd-2015.json.gz",
+    "sha256": "e8e98cf6686e923e4de80083d5e7f2f80dc8d646c99230973a6dddcc311d72f5"
+  },
+  {
+    "file": "nvd-2016.json.gz",
+    "sha256": "8b05019cca073c6a6f0c839fb42f58c4e719a27108b0e2fef2076f51818dec58"
+  },
+  {
+    "file": "nvd-2017.json.gz",
+    "sha256": "1b74867c392fb7b4f414afcc533e565682b99e8fd5a6cff1f9a716e907970eb4"
+  },
+  {
+    "file": "nvd-2018.json.gz",
+    "sha256": "a5cb04c3f44b1ba3146ee3a65d58c43612ea0f2cace98c2ba9b29e06af805097"
+  },
+  {
+    "file": "nvd-2019.json.gz",
+    "sha256": "be2b21f0b361cf63831f9415248dfa130a958d88fa2b8450c3fdd04e4a74103f"
+  },
+  {
+    "file": "nvd-2020.json.gz",
+    "sha256": "62777003912a2d066e9d9a1df81e5ca3aff846ff7c3f2f583350549f09ec07a5"
+  },
+  {
+    "file": "nvd-2021.json.gz",
+    "sha256": "ab5e3123cc1e17872faba869b65e1a3f801c41827a3e4bf9cec8100b00a88f80"
+  },
+  {
+    "file": "nvd-2022.json.gz",
+    "sha256": "83c9d4c5c0e470452ed65f91037ab9e1312d75a6b22de9828dcfbd2a7911082b"
+  },
+  {
+    "file": "nvd-2023.json.gz",
+    "sha256": "d2ec4eccbfc71aa2d91d50097bd1cd731e425a9632a1c6328765583b55d67a41"
+  },
+  {
+    "file": "nvd-2024.json.gz",
+    "sha256": "6b54d70e88ee80c88033c292385eb69f60783809e62f1b267cd702ded9c4c7e0"
+  },
+  {
+    "file": "nvd-2025.json.gz",
+    "sha256": "69c9c19a2668d7d0e4845897e6285fccd820b4263d6d1df106587dcb54e68748"
+  },
+  {
+    "file": "nvd-2026.json.gz",
+    "sha256": "4930213d5069cbadd2f2653d5e6d410d413dd9d405cf03c6c7227ac67695bbf0"
+  },
+  {
+    "file": "olwork-ai.json.gz",
+    "sha256": "f5bd2e502e1b3adbf3d3e3e701c83faaa9cdb3493417b4f8a5591af4b8d35449"
+  },
+  {
+    "file": "olwork-business.json.gz",
+    "sha256": "b12f815ef9288d0705720da666ee99deadc2fbec84f63add681093d5e484cda5"
+  },
+  {
+    "file": "olwork-data.json.gz",
+    "sha256": "8d6e5e0543ef41efac8f8bb2ec5ad3e4f6b12e90f558eba167eb25608405dc01"
+  },
+  {
+    "file": "olwork-design.json.gz",
+    "sha256": "931c3c2f244b92b317df4cfe723c6e1019875ea0b8d86378477f237e018156d7"
+  },
+  {
+    "file": "olwork-development.json.gz",
+    "sha256": "9c59795c212de2221377bb2d47e08f8b629eccc06c0ead14d8ce1c8730f7eb09"
+  },
+  {
+    "file": "olwork-finance.json.gz",
+    "sha256": "bb74349ddcaf5fa4205490aa131c5a422585bf24bfab850536d3c6ce854fe6f3"
+  },
+  {
+    "file": "olwork-gaming.json.gz",
+    "sha256": "9decbf9fbf1a1e9c074edd77f1aebbf5751a4aec48f89730ebaaed924364040c"
+  },
+  {
+    "file": "olwork-infrastructure.json.gz",
+    "sha256": "dc958069007f60782762ec4b5b04b61336ad50683ad78babae3f27c2ea7188c9"
+  },
+  {
+    "file": "olwork-mobile.json.gz",
+    "sha256": "46e17e9d56b05c84c5433bab615aafa521e9c4149606555683ddb304ee52d8b2"
+  },
+  {
+    "file": "olwork-productivity.json.gz",
+    "sha256": "142301669afc3386a8816948f00fff9a850c8550929ef8190e443aab200d1a05"
+  },
+  {
+    "file": "olwork-security.json.gz",
+    "sha256": "bc4559c2601cf3b75925ddb58b4403f5464b97311b461b3bbe365a3ba2a1be3f"
+  },
+  {
+    "file": "openalex-ai.json.gz",
+    "sha256": "13e13e6e603d7d358231d3224111398ead108bb79f3f665d7c9f3c88165defce"
+  },
+  {
+    "file": "openalex-business.json.gz",
+    "sha256": "18f056666067a576fb3a464cf460bf405f57c9204ac31095ef7c4bd0d6c1db7f"
+  },
+  {
+    "file": "openalex-data.json.gz",
+    "sha256": "bfc990d9e6819768a06c71ec7964ac08c807d66efd0faf97b232473b6c704d91"
+  },
+  {
+    "file": "openalex-design.json.gz",
+    "sha256": "5b99e855864ab547a97c95543d009ffe31284a32b8b325493314d83935c3257f"
+  },
+  {
+    "file": "openalex-development.json.gz",
+    "sha256": "e2d38bc06353a2bfcdf8cacdd96d65948a98d202057b3722734d5fa3f38b948a"
+  },
+  {
+    "file": "openalex-finance.json.gz",
+    "sha256": "2294fe8e6942121057e4e83a4a5264b2c09462a29e8311c00e448283f6f9e032"
+  },
+  {
+    "file": "openalex-infrastructure.json.gz",
+    "sha256": "2d6c279210463fc87e2ab642ac556496eb395b53b6df7c8fca3c9d92e8dc0828"
+  },
+  {
+    "file": "openalex-mobile.json.gz",
+    "sha256": "a67019dd4aae5233d3a7f29fc460905540e38fad6d67eb6dbeb989b5657240ab"
+  },
+  {
+    "file": "openalex-productivity.json.gz",
+    "sha256": "864833caec5768480bfc28d43339d8659989202de781b3c13d2aadc8fabbbd46"
+  },
+  {
+    "file": "openalex-security.json.gz",
+    "sha256": "8b5f9d6974adc8782d3116166a89ead35edfdedb055fc76c0a9bf3fc67e525ba"
+  },
+  {
+    "file": "ror-business.json.gz",
+    "sha256": "85cf9c7ef34423a4b6d4d2c7392dc427fb17ffaccd61dbc787434b55c1e3ee67"
+  },
+  {
+    "file": "ror-finance.json.gz",
+    "sha256": "d8fd7e420b9ad7edf42605e36ede13d0d7f5343401bc55a806890e3b6a7401b2"
+  },
+  {
+    "file": "ukdata-business.json.gz",
+    "sha256": "609ca40e4cf991f8f2aa3bd25ce104d7166f922d452a30b41173a6f0d8a1fda2"
+  },
+  {
+    "file": "ukdata-data.json.gz",
+    "sha256": "cf2671ca4d7d4d7741a283493300c63d668877517b936ce4b6286c859cb67ee8"
+  },
+  {
+    "file": "ukdata-finance.json.gz",
+    "sha256": "def59e1c48418ea0be7cbf8b6999210e5b8723022a3dbe263a98e85c3818d764"
+  },
+  {
+    "file": "ukdata-security.json.gz",
+    "sha256": "65aafc7c792c8a8cea277840b7b07d096a20ee8d1a21c067cb1a8aaafca8ffaa"
+  },
+  {
+    "file": "wbcat-business.json.gz",
+    "sha256": "14f7696a15b917615283f8a4c2af4f4125b660260bb90f2bf522f9f09586c6b4"
+  },
+  {
+    "file": "wbcat-finance.json.gz",
+    "sha256": "7bf4394c8d9e51ed90820aecd00f9bed8979681a145f5eb80ebb9ae2a90d1589"
+  },
+  {
+    "file": "wbcat-infrastructure.json.gz",
+    "sha256": "9786cd46393aeccb8c24e23de94c7dfbde7c07f3f5e2c552eea6fbd15d327fee"
+  }
+]
