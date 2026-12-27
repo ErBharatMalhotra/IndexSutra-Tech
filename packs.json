@@ -1,5 +1,29 @@
 [
   {
+    "file": "amo-business.json.gz",
+    "sha256": "f6ea960a313e76381caa784cbb6f96f679e08ae9a29f4c2bbeafccd2884c03f4"
+  },
+  {
+    "file": "amo-design.json.gz",
+    "sha256": "61979c27fe72e2c15fd25bd9e66c3472fb3b9cd8a05c899b17aea40836c5b3e0"
+  },
+  {
+    "file": "amo-development.json.gz",
+    "sha256": "4f11d0d9d557d30af9961d14b3be937e65cfa01de2a12b74b190e2184db99890"
+  },
+  {
+    "file": "amo-gaming.json.gz",
+    "sha256": "bc457332dae3ac1ee99622db7becb093b96319a06894c2b09c3f7d49b25dcda1"
+  },
+  {
+    "file": "amo-productivity.json.gz",
+    "sha256": "802233fad652afefc16c65c40e82636b7943ad16e62767df2d3e58d8ece839b4"
+  },
+  {
+    "file": "amo-security.json.gz",
+    "sha256": "e4298fbdebc8132c9a7390aad86e96570a31bef767bfb0bb35cb8c945667222a"
+  },
+  {
     "file": "apisguru-ai.json.gz",
     "sha256": "c972457be28f68f167af776f322e89b7d4acea5aa040a7fb47c8cb218326838f"
   },
