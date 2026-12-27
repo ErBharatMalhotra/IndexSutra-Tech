@@ -188,6 +188,582 @@
     "sha256": "099cab0441fa725a54c62775ebaf64aea6f704b2db66de71bc8aaa95faf65c18"
   },
   {
+    "file": "crate-ai-0.json.gz",
+    "sha256": "17e606f75bbadcea87c9ee363870b3009a0f231ff1538e117020cb6a562f0308"
+  },
+  {
+    "file": "crate-ai-1.json.gz",
+    "sha256": "9e74682de1710cc35af726c9fb0961806106a73a23808ea7f47ba9c844721c99"
+  },
+  {
+    "file": "crate-ai-2.json.gz",
+    "sha256": "7f9d2f04d0e98fd0ca1ebbec8ca0f4316d2d54e7a67d99d3f5ff7c8c1dd6b6cb"
+  },
+  {
+    "file": "crate-ai-3.json.gz",
+    "sha256": "865e66c2a08b6f6b02598efb1bf06fbb59267e0ebf6e85b79793e3f211062ce3"
+  },
+  {
+    "file": "crate-ai-4.json.gz",
+    "sha256": "a86067c905f0f81052f3e6fcdc39226fdba994ca19b905f986098197c6bce920"
+  },
+  {
+    "file": "crate-ai-5.json.gz",
+    "sha256": "b32c2a2a32bdf0edb7daa1fc96b0a55af4918d700e1fbba508ca6172bc18bc6e"
+  },
+  {
+    "file": "crate-ai-6.json.gz",
+    "sha256": "e46d73e050dc2f7fb2702bb464498ca10125de5dc93b412a7c65493f90e54ff5"
+  },
+  {
+    "file": "crate-ai-7.json.gz",
+    "sha256": "71287f72a653b3090f99fd8791875315c59b998ea06321bf492e11a5e70e4032"
+  },
+  {
+    "file": "crate-ai-8.json.gz",
+    "sha256": "7d0edba4424d29cdd9e521f84d64a66030401c9f241046765b5bef399a0c9d62"
+  },
+  {
+    "file": "crate-ai-9.json.gz",
+    "sha256": "e8a67c157a3939a93315ff82ccdbca4947181ddd7be8a1e404becf9105648b15"
+  },
+  {
+    "file": "crate-ai-a.json.gz",
+    "sha256": "febb12aca1e7dc0cc10163abae815d0503b33ba1382de22a15e5a2c768b7d3e9"
+  },
+  {
+    "file": "crate-ai-b.json.gz",
+    "sha256": "260c5aa77eddfafc62ea2e938a2eb3bf59a5912feaa8ad916fbef51d985d9f3c"
+  },
+  {
+    "file": "crate-ai-c.json.gz",
+    "sha256": "6941da4409ae0d1529dc20a276b869f536407348f0fb3c7b65b1299c673a7a34"
+  },
+  {
+    "file": "crate-ai-d.json.gz",
+    "sha256": "08ad7067ade71ae9f4008bd7cb0ce6205c7107d5889877202fdfc784c448c034"
+  },
+  {
+    "file": "crate-ai-e.json.gz",
+    "sha256": "edd6e9ef1043c6b78f0ba717d5974e4d8532e581653b9fc15147845bca4259b1"
+  },
+  {
+    "file": "crate-ai-f.json.gz",
+    "sha256": "70ed0d26ce492494913df6050d656709174fa60caccbef07679d5185698a1764"
+  },
+  {
+    "file": "crate-data-0.json.gz",
+    "sha256": "e93ce7dfaa2db1789d8ae88d1454ee3cc8a2d96db30f55c80e9887f8fc0b1e96"
+  },
+  {
+    "file": "crate-data-1.json.gz",
+    "sha256": "14ee996292d8f87fe02f432b4c4472375381be2719566b9f5ca9d08cedd8a19a"
+  },
+  {
+    "file": "crate-data-2.json.gz",
+    "sha256": "98f7534255ddc8bba0ca1e6cdef9fcb29d306568fcebcb10d4218fea70b84dfe"
+  },
+  {
+    "file": "crate-data-3.json.gz",
+    "sha256": "6854b20bb5695d38511db0f4084c932c03e0f776aa034761ba64ba4ce9915230"
+  },
+  {
+    "file": "crate-data-4.json.gz",
+    "sha256": "94c962452fa4382c57f513d073bc18b776be31012f559562bebe590af91cd20e"
+  },
+  {
+    "file": "crate-data-5.json.gz",
+    "sha256": "b7c31736ca725586f15959d17d75eb142b5b3064b7c28d434ad8dd3981ddc732"
+  },
+  {
+    "file": "crate-data-6.json.gz",
+    "sha256": "673e365192d34e56168c2bae611d619e631ad2d85bcabd63248dacb5b4ea36d3"
+  },
+  {
+    "file": "crate-data-7.json.gz",
+    "sha256": "f3572bdbe731ad3dcc4703b1eb6b825e1871b5df7c540fac61a7fdcd90263b93"
+  },
+  {
+    "file": "crate-data-8.json.gz",
+    "sha256": "5b1d3bd9242e7c489bd487f651009cfc50a0cc913e3a9dcc13b6e70358b81f5f"
+  },
+  {
+    "file": "crate-data-9.json.gz",
+    "sha256": "01c30a818d7b221b1417d582288021b4f05a56843ddaaf890a3f52fee4bab2b7"
+  },
+  {
+    "file": "crate-data-a.json.gz",
+    "sha256": "2f90875eb5b855eaddb07e6a86797f6403616c5230706d5467e880e726438a76"
+  },
+  {
+    "file": "crate-data-b.json.gz",
+    "sha256": "183667f1de1bda09277e68a03e643632b46b60c60eb318d74f0e34f6be45157b"
+  },
+  {
+    "file": "crate-data-c.json.gz",
+    "sha256": "d6320106c9eff133c557bc1c84c3ea989da42862170ec21711f61a7f2bebc721"
+  },
+  {
+    "file": "crate-data-d.json.gz",
+    "sha256": "1d3dfbc506479baad30ade88675c24914367427bd71c60211daf1eae1239a4b1"
+  },
+  {
+    "file": "crate-data-e.json.gz",
+    "sha256": "f767c4ec9eb26e5946a6bc3573e46cf7972e0b3763c26a2b4291098f9b3e726d"
+  },
+  {
+    "file": "crate-data-f.json.gz",
+    "sha256": "acd7a4569477af9f01ce70ed28368cc96d8c2130f16f3342e5a9e392d2f78291"
+  },
+  {
+    "file": "crate-design-0.json.gz",
+    "sha256": "ca2855bec358527efb689136b8ac586580b98c5cf8ebedfb3abe68d20b05c386"
+  },
+  {
+    "file": "crate-design-1.json.gz",
+    "sha256": "942c17fe3881e26a9aa4a4b1158e05a57f3fa511faab350d9715ca0264e3aa49"
+  },
+  {
+    "file": "crate-design-2.json.gz",
+    "sha256": "376220cc20f806c7d8f731d543c1a8ef777296b839b7bccc046adaf9bcf26a9c"
+  },
+  {
+    "file": "crate-design-3.json.gz",
+    "sha256": "276fab10f491cf4291987f394db73b085b02b5074cef48b310f4e522f813d7df"
+  },
+  {
+    "file": "crate-design-4.json.gz",
+    "sha256": "7e67da94ab14461266594896723dbb93f9a23088685568d9ae9d6888b3f49401"
+  },
+  {
+    "file": "crate-design-5.json.gz",
+    "sha256": "2c56ecc3916450562c839c2d650544ab21e4489e5ef5a532ac972a6f382c8e14"
+  },
+  {
+    "file": "crate-design-6.json.gz",
+    "sha256": "388f7a5cbd367c611b62b9a140ae12e8880a1180ef2eebfe6bbefdca02ab57a5"
+  },
+  {
+    "file": "crate-design-7.json.gz",
+    "sha256": "52c7c3699a11158c971e436114813db9c2e6c0811cf8f5dee9b466d0eab6b94a"
+  },
+  {
+    "file": "crate-design-8.json.gz",
+    "sha256": "2e6500dc4ee5aba301b8801c916c5bdb89f1e7ffffc8db6ade320bc55f809bd6"
+  },
+  {
+    "file": "crate-design-9.json.gz",
+    "sha256": "0846c43acb9e434b1e79c20f77c145ef4e871b1f0c61c56a92304b79574658be"
+  },
+  {
+    "file": "crate-design-a.json.gz",
+    "sha256": "c002eed8a96424e8a17bb0dcd7740f6ebc694ed9ba6293b4441cb88eb63bced1"
+  },
+  {
+    "file": "crate-design-b.json.gz",
+    "sha256": "ce75c6e787047893a513f38475a8f18b7b20736c60f2ee389eca0a39d28079f6"
+  },
+  {
+    "file": "crate-design-c.json.gz",
+    "sha256": "e500d158d271ce68c1e067ce06805f610f536d4701001518f438c0f649f5c006"
+  },
+  {
+    "file": "crate-design-d.json.gz",
+    "sha256": "356972c0fd2cb89d4b3d0aa4f18bae49899cdbecadf5db783356ea3bfd216552"
+  },
+  {
+    "file": "crate-design-e.json.gz",
+    "sha256": "03fa6caceb501589455481bbb48feee365c41f5e3aa5bcb5641214fed686e9cc"
+  },
+  {
+    "file": "crate-design-f.json.gz",
+    "sha256": "0e70072b0d6712f2d78eaf2d3f508898b1d2ac89351fcca9bb20b75622d48bf3"
+  },
+  {
+    "file": "crate-development-0.json.gz",
+    "sha256": "04ed40a9b5bf54de52cfc3b833b2be19933e960641a02b3783503d75ceecbffe"
+  },
+  {
+    "file": "crate-development-1.json.gz",
+    "sha256": "bdd11da72ca2b0ce310feee649c1892bda1d2a2c5ed87ed024925ca565ed6bbf"
+  },
+  {
+    "file": "crate-development-2.json.gz",
+    "sha256": "b7e4c88e6fed4ce35a2eb3668e3454c7e7a86e1b4a386570b940a78180a77ead"
+  },
+  {
+    "file": "crate-development-3.json.gz",
+    "sha256": "c5a75d38f71d2259cf1035dca40c226f6578bce7134ba5a7050e0a40fbfbd934"
+  },
+  {
+    "file": "crate-development-4.json.gz",
+    "sha256": "f6856fc8db43cb8b71df24f20381144d9d768328620cfb9eb270e1c7d6d39257"
+  },
+  {
+    "file": "crate-development-5.json.gz",
+    "sha256": "4aa3ebae3138a6b450edb422525bb220f0732f19f72691cab7bca50a44ab9d2e"
+  },
+  {
+    "file": "crate-development-6.json.gz",
+    "sha256": "c90073f43bcfcd5fb7d41c259fce46df39caa7a13c9092203e19bc6410b81ba9"
+  },
+  {
+    "file": "crate-development-7.json.gz",
+    "sha256": "2088459e9a4ffa4fe05663708267e9e88ff5314b395b823498447bce3899ed52"
+  },
+  {
+    "file": "crate-development-8.json.gz",
+    "sha256": "2c5e3cc75978dad4d3a74a61dc997e525ec08f8122d354bb7255ff1f460cc29b"
+  },
+  {
+    "file": "crate-development-9.json.gz",
+    "sha256": "a41164c904ad7499dccc8ee39ef8de2ec14c90d24845b46602f19f3cfc2cf4ab"
+  },
+  {
+    "file": "crate-development-a.json.gz",
+    "sha256": "fc1a9f8eb68ed6680017a19fe33bfa7f81788eb26e060c84ee23d99eda7ad38d"
+  },
+  {
+    "file": "crate-development-b.json.gz",
+    "sha256": "42711d3390011f60853c5c750e05a25947872ab9cb9510d60b2ddd287e0a3a82"
+  },
+  {
+    "file": "crate-development-c.json.gz",
+    "sha256": "81ebd95e80762ba8a3ddad080e08e00ecec11abd6e6313d6da8fd149fd3ae416"
+  },
+  {
+    "file": "crate-development-d.json.gz",
+    "sha256": "c8dec1927336bdc61a817a0803d86a0884b846a0e5eac57a3ecad417a65bcf3e"
+  },
+  {
+    "file": "crate-development-e.json.gz",
+    "sha256": "fe503beea9c7338f0510327f0eb26cbaf85792b9af56839a5600472d7fd38bb0"
+  },
+  {
+    "file": "crate-development-f.json.gz",
+    "sha256": "63dc60f61a7937da73777e265392c1f71277e59e0341c5b4cebd5d8ea15abaa0"
+  },
+  {
+    "file": "crate-finance-0.json.gz",
+    "sha256": "c9d000741f4ca2b1c28e443ceeb76d5a6bf2b386255bfc28a2cc6f995fd78d17"
+  },
+  {
+    "file": "crate-finance-1.json.gz",
+    "sha256": "1aad3f211b188a152350127f0fa9c8b7c0154811172bc1f1a69ca568c01e4bbc"
+  },
+  {
+    "file": "crate-finance-2.json.gz",
+    "sha256": "44ecb00a9cf8f7a38aa3d6e053f0e87a966cd95aec37cdffbd4825d445cc0ede"
+  },
+  {
+    "file": "crate-finance-3.json.gz",
+    "sha256": "d8569ee7171b20d0da64cac58e36e69fb7c1a16c144c4e043e9fa7e9e798d673"
+  },
+  {
+    "file": "crate-finance-4.json.gz",
+    "sha256": "2848d462e08a06ba37695033e316a9a56794fa95ddeba4dd2a31eda4c3917a93"
+  },
+  {
+    "file": "crate-finance-5.json.gz",
+    "sha256": "0ec32a2ff6e629b16eba920a74afba3b80fcec580a7958feb96574d11c096b90"
+  },
+  {
+    "file": "crate-finance-6.json.gz",
+    "sha256": "912849923e81be1a10c38e85e532773ca8e216dcaa369ac23dff59ac0ebf4149"
+  },
+  {
+    "file": "crate-finance-7.json.gz",
+    "sha256": "b666f7fdccb77ef58b07451dbedcc4c45c8487c4bd79a4bcdf54784881de075c"
+  },
+  {
+    "file": "crate-finance-8.json.gz",
+    "sha256": "56fcb835fb7b5f74aa67fda44e3743d17d3b61470ddd0f49c697b9b37ad4950c"
+  },
+  {
+    "file": "crate-finance-9.json.gz",
+    "sha256": "5d2daeb6706fd6e914b4d8c69f1138bc16bbe7cc389eb832e8f05606275983e4"
+  },
+  {
+    "file": "crate-finance-a.json.gz",
+    "sha256": "f22ad1ad2a34f1343e53705780f161a828e9cec296935ec51e44b15c6d239e65"
+  },
+  {
+    "file": "crate-finance-b.json.gz",
+    "sha256": "6acd1df83bb69d4810de5e495e89a4b790c6fdc60a2c7e0fadb898c4526298bd"
+  },
+  {
+    "file": "crate-finance-c.json.gz",
+    "sha256": "58bcb4444efff9337cbf3df7d4999add79d1de48f19e64adef7de842d558f41f"
+  },
+  {
+    "file": "crate-finance-d.json.gz",
+    "sha256": "17e5120f89a5db66f7757556c968ec391dbd2738611c8da570f1b1e6550f8fe0"
+  },
+  {
+    "file": "crate-finance-e.json.gz",
+    "sha256": "5a4bbd627abded3822929ae7dff973db5ae103712b3fb0b675217a82b7fe2068"
+  },
+  {
+    "file": "crate-finance-f.json.gz",
+    "sha256": "ea60c67fc4ae5826f017bf15b8bd14df6a242f509a292a8f8533812131c42026"
+  },
+  {
+    "file": "crate-gaming-0.json.gz",
+    "sha256": "58358f72b65b586632e7d2f547aff91733dcc5ee01aaec8ca91f320b1176925b"
+  },
+  {
+    "file": "crate-gaming-1.json.gz",
+    "sha256": "ceded84d0c0ab33e22d24d16c5a0e37ce0188f0d31f82dab5e902023ad4841a9"
+  },
+  {
+    "file": "crate-gaming-2.json.gz",
+    "sha256": "b9f0324dcfaf76369c44a6691e3f7875b5a092a830921f90218be1736ee90144"
+  },
+  {
+    "file": "crate-gaming-3.json.gz",
+    "sha256": "5ec6947719d625a5bcad51d11b44b748412bfff7207dff447862a5c9935e3f8c"
+  },
+  {
+    "file": "crate-gaming-4.json.gz",
+    "sha256": "6573b2614de1b4693974e2dadc71506327cfdebe8910a2813611400a39168e14"
+  },
+  {
+    "file": "crate-gaming-5.json.gz",
+    "sha256": "6d60dd8d3f88d076f44f52b7bd2815ccc01904e4323f3432c80485c39cd96dff"
+  },
+  {
+    "file": "crate-gaming-6.json.gz",
+    "sha256": "06fcbef05dee5cf33015aa25780bf31f2abf564bf93d67737146c19e62ec24aa"
+  },
+  {
+    "file": "crate-gaming-7.json.gz",
+    "sha256": "90d2f0ddf3a2e8b0642f41848bad659c79033ca72adb360cee72be54f3647b2e"
+  },
+  {
+    "file": "crate-gaming-8.json.gz",
+    "sha256": "71c9b126ef65d586483b0c1d7ff2002735c55ee40b61347660f7d965ad1e1788"
+  },
+  {
+    "file": "crate-gaming-9.json.gz",
+    "sha256": "5055e53f39f3db042fc0a9c1c03db253703da6055b588196f63c45d5e20c20e6"
+  },
+  {
+    "file": "crate-gaming-a.json.gz",
+    "sha256": "0ac4de2ae1abe2d9963a38cc27d1518c8be0327d062c33ca672a6ec681455b01"
+  },
+  {
+    "file": "crate-gaming-b.json.gz",
+    "sha256": "18f5fc3c15f74410d687e872c3449a26c777e2eaef2e1ca0c24265aa8e1625e3"
+  },
+  {
+    "file": "crate-gaming-c.json.gz",
+    "sha256": "020a4336cf085fc13b374332a42034ca2f95f87749f1f964edcb609a12093c6f"
+  },
+  {
+    "file": "crate-gaming-d.json.gz",
+    "sha256": "335e3107cc3c87837708ac6723f239165de107e95d7cf91bdb5e6bfac92cd6a5"
+  },
+  {
+    "file": "crate-gaming-e.json.gz",
+    "sha256": "8e666e9ff1fe492e3ae4a2103908f5e37726a6f87f8c0bc50ddc695b2d75f541"
+  },
+  {
+    "file": "crate-gaming-f.json.gz",
+    "sha256": "8f61645e27c52d4f5ada8a1498608aa9464c5ec2bf378950f62a9a2b648df1cc"
+  },
+  {
+    "file": "crate-infrastructure-0.json.gz",
+    "sha256": "64801e9e77e09523a83d23acf5bff41c98346d8767bec7496f4013908dda85c4"
+  },
+  {
+    "file": "crate-infrastructure-1.json.gz",
+    "sha256": "0cd0f574fe8c86fd7f4928ad0aa23267aeaebda457ce9412a76692902eb6f6c2"
+  },
+  {
+    "file": "crate-infrastructure-2.json.gz",
+    "sha256": "5957873614d16012911f0336ed738b95d5647b7ddb24b23212f36c45d93c9c48"
+  },
+  {
+    "file": "crate-infrastructure-3.json.gz",
+    "sha256": "b9ec67982142975e3eaaaeb0e85a3aaee8cfaecf4a4f35916d34457755261505"
+  },
+  {
+    "file": "crate-infrastructure-4.json.gz",
+    "sha256": "08367dd6d0cfe605b9d63a85f1ae9c0a566e3e8ba4f7f55534ce3b726166e3e5"
+  },
+  {
+    "file": "crate-infrastructure-5.json.gz",
+    "sha256": "b84e7127a4451d5bd6c23afa5fc789fb8b53631a78dbfb9584412230cf600d90"
+  },
+  {
+    "file": "crate-infrastructure-6.json.gz",
+    "sha256": "f534aa803b0c77b29fd7fa4c8b8a177336c740897597c7ba67740814f6bd022f"
+  },
+  {
+    "file": "crate-infrastructure-7.json.gz",
+    "sha256": "73346966f2c7be697541e075e077f575f89e2b1f11de9bcecfaab39ab166ebcb"
+  },
+  {
+    "file": "crate-infrastructure-8.json.gz",
+    "sha256": "451299d1f2ef6ef20200d1412c96b366bd79808cf65ccbbbb254ff8c4181802d"
+  },
+  {
+    "file": "crate-infrastructure-9.json.gz",
+    "sha256": "dfd786e04e03ec3a024fc490bf14f952b74c0f841067f41592f0d4071eed12b0"
+  },
+  {
+    "file": "crate-infrastructure-a.json.gz",
+    "sha256": "9a949d610005e331a0452db4759ff445c3f9343f86df32da03cb45b8a6c2edae"
+  },
+  {
+    "file": "crate-infrastructure-b.json.gz",
+    "sha256": "93a31df8634d3dd2d1e505aad28ed7e16dac33007466a138f11378485782f37c"
+  },
+  {
+    "file": "crate-infrastructure-c.json.gz",
+    "sha256": "f9ad1e0bac2174d0bdca46b5ee4395492133f18faa589c1077e50a2ced4a50b9"
+  },
+  {
+    "file": "crate-infrastructure-d.json.gz",
+    "sha256": "37b161d4822e146128966e320ad34879917ee588c4602eccce626764c4fe67a6"
+  },
+  {
+    "file": "crate-infrastructure-e.json.gz",
+    "sha256": "0e85794d7658ea83530ea59c770487f11361a70140be1e2bd1a9002358e93c95"
+  },
+  {
+    "file": "crate-infrastructure-f.json.gz",
+    "sha256": "b133bd5473dd48a3434f9b77be79d797223bd5cea273530309b29d832fb47c7d"
+  },
+  {
+    "file": "crate-productivity-0.json.gz",
+    "sha256": "882ec1fc9b9d800984e3e2789e0b85d05d94e4ca6b6589c862424552738c9f70"
+  },
+  {
+    "file": "crate-productivity-1.json.gz",
+    "sha256": "d6811c8f332dc4d8e4203c8e6dca904d132b6f6bf0dcd52a5898af0f96426fe3"
+  },
+  {
+    "file": "crate-productivity-2.json.gz",
+    "sha256": "3bd4ceacb9278fc892e848811d02d9a7f2b3b9ca339b5c68f069c57b2affd2b7"
+  },
+  {
+    "file": "crate-productivity-3.json.gz",
+    "sha256": "a6c31851fe2d49ad1da4a02150c6ab3eaa37d61a613c297ea800a54efec1c022"
+  },
+  {
+    "file": "crate-productivity-4.json.gz",
+    "sha256": "89d209f700e8dcbf1b3295709cb9def5cb990ec648b94319150b9ec065ce56db"
+  },
+  {
+    "file": "crate-productivity-5.json.gz",
+    "sha256": "7022214dbccef381f2bd2be9e327498ea2957f293ae3e04022f8a85b4ec7a24f"
+  },
+  {
+    "file": "crate-productivity-6.json.gz",
+    "sha256": "b2e79ab9dfb519ab0417d2629916a2aab92c35e363b8ab0a8ebbd71819be404e"
+  },
+  {
+    "file": "crate-productivity-7.json.gz",
+    "sha256": "03cfaaa1537d0c938cddf0ecb14a6e059d34b40cc70b9dfaf63191519c13b287"
+  },
+  {
+    "file": "crate-productivity-8.json.gz",
+    "sha256": "251684f2aff0134a4bb1df1905ecd9b07f36ccd398a50f8074fc94a831433f2d"
+  },
+  {
+    "file": "crate-productivity-9.json.gz",
+    "sha256": "e31185c4d3342869f5bbc37057345f349759522fb48c404d247353777be46a45"
+  },
+  {
+    "file": "crate-productivity-a.json.gz",
+    "sha256": "e7a689641a7bbeefe6518023ae1c97f60ee9b3853ddac147bf715b90a8470f52"
+  },
+  {
+    "file": "crate-productivity-b.json.gz",
+    "sha256": "f2e06aea86833d88d7c784714fd247a1f00622a257e4f4b437d608634274ecad"
+  },
+  {
+    "file": "crate-productivity-c.json.gz",
+    "sha256": "cd097b3148ab344b13c09ba04756188d22621b0239d2f26531d4619d8c64ff57"
+  },
+  {
+    "file": "crate-productivity-d.json.gz",
+    "sha256": "dcb3b9ce58be2f4afd927ed58371a6b215641ec262002e958b004dccf3e013ce"
+  },
+  {
+    "file": "crate-productivity-e.json.gz",
+    "sha256": "1c0238626206a4bf945af1bd4c578ba5d0a0261250ee2903e5354a2f6b8466ce"
+  },
+  {
+    "file": "crate-productivity-f.json.gz",
+    "sha256": "5276e159230b9524097e60a43009b3c310bd9934ef5ad45d446c29f51acf7c4d"
+  },
+  {
+    "file": "crate-security-0.json.gz",
+    "sha256": "6ee6e00ec5255866fdcd18ee52c063df22a12eeefe4351b90c76bd02af48fb4e"
+  },
+  {
+    "file": "crate-security-1.json.gz",
+    "sha256": "5f8a879598baad662f6a51a43fd349bff182178c687c8db4ffdcd666542f4495"
+  },
+  {
+    "file": "crate-security-2.json.gz",
+    "sha256": "c34b8329cc2fc505b8ffa898f12c302b24492ebd92bb20bcb88a4187010118ba"
+  },
+  {
+    "file": "crate-security-3.json.gz",
+    "sha256": "d991f3e4aaa13c46f972aa99789080cef3c9f08894d77a632ce5d7326e73bed4"
+  },
+  {
+    "file": "crate-security-4.json.gz",
+    "sha256": "29cedfeec88be14aaaa59347cc56c4c59f3bb2579170061906dcc6a3a0199853"
+  },
+  {
+    "file": "crate-security-5.json.gz",
+    "sha256": "f2498226a83adfbebaecee72b1bc97c83b1a919cc4ba2d7ad5af36a40c3c123a"
+  },
+  {
+    "file": "crate-security-6.json.gz",
+    "sha256": "94e9ea4b481fc0218b5e002aa32ef74eeee30854487a3f6a4691ce57ac4fef3e"
+  },
+  {
+    "file": "crate-security-7.json.gz",
+    "sha256": "9fcc8158e6b9c6a459f5d20f8ed1aec8992537412d5f538f90f9de5401e21a1b"
+  },
+  {
+    "file": "crate-security-8.json.gz",
+    "sha256": "ef64054308a1e1be2b1f0718459dc3e1784d07bdad3627f7fc7ab3bab548b008"
+  },
+  {
+    "file": "crate-security-9.json.gz",
+    "sha256": "e5ba0058d92de1a09bd78a64f26945719334f9f2927825659e8caf62c7c3ff16"
+  },
+  {
+    "file": "crate-security-a.json.gz",
+    "sha256": "b0dc75a4cd0fbe18d94f1c96004769f21df7d7a220bdbf278fcc1e4a28dbf437"
+  },
+  {
+    "file": "crate-security-b.json.gz",
+    "sha256": "2ab5cf055f7ef45d48d911082526e3e0fa0cba3e32030d4cef47b65b328a2ff3"
+  },
+  {
+    "file": "crate-security-c.json.gz",
+    "sha256": "f8f0766151e1149fec0d49abcacdf1400623bb52279d4f18d4a6b8c2a2c5d2df"
+  },
+  {
+    "file": "crate-security-d.json.gz",
+    "sha256": "51f9659d998ba92b53ed7c8bf1c1c47b81a912e7d78194bcb5e6c8eda65da3a6"
+  },
+  {
+    "file": "crate-security-e.json.gz",
+    "sha256": "acd8c1a338aa9a90b708de95cf720e2f6246511ab85a22770b0beaeb19306d3b"
+  },
+  {
+    "file": "crate-security-f.json.gz",
+    "sha256": "2192ac6b57c3fe43db1efaf323511d3d42b9df3c55e1f61e48ae2fd0e20102a7"
+  },
+  {
     "file": "debian-ai.json.gz",
     "sha256": "f82b7f9b810ce9fc63490cf81bcb4598e5f9931dd09ecd0b9745a7e14df2fd0c"
   },
