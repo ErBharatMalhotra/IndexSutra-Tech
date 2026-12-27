@@ -312,6 +312,46 @@
     "sha256": "4930213d5069cbadd2f2653d5e6d410d413dd9d405cf03c6c7227ac67695bbf0"
   },
   {
+    "file": "oajournal-ai.json.gz",
+    "sha256": "9c512da3bfbdce241ccd6e217a723acbb9061a7cebc724178cdaed866b36a5ac"
+  },
+  {
+    "file": "oajournal-business.json.gz",
+    "sha256": "c0df1be6f618c3e7052f9959a8d0e79a960cedc9d22836451dc23e863bf88fc1"
+  },
+  {
+    "file": "oajournal-data.json.gz",
+    "sha256": "1bac6c55fed938724c4b4e79adb7b674cb2e2de2a98871359aefa07d3ec0571d"
+  },
+  {
+    "file": "oajournal-design.json.gz",
+    "sha256": "9146e235c0c5fe32def79958ea4bf6b02e4916831749789f00c04f2d5251d132"
+  },
+  {
+    "file": "oajournal-development.json.gz",
+    "sha256": "4693593c4abcba3c5218ba448820d9ebb4f6177b1d7371dabd5da2fa4954f8b2"
+  },
+  {
+    "file": "oajournal-finance.json.gz",
+    "sha256": "c34a63c4e9f260a1330aa25151ca102f6248e7c5d2bbdb5c6d30388df8f80e79"
+  },
+  {
+    "file": "oajournal-infrastructure.json.gz",
+    "sha256": "4129362721357179905df50c60fcb4e5e4c5951d83564c78455f6dc4f65d05e1"
+  },
+  {
+    "file": "oajournal-mobile.json.gz",
+    "sha256": "2d499ddcecb47a9039ef15009c66681347e3cc2e149eed300720f77161cc2e46"
+  },
+  {
+    "file": "oajournal-productivity.json.gz",
+    "sha256": "5bd104ac2bc30787141097e9160ab43972b30519beffd728d41a410a43ca5859"
+  },
+  {
+    "file": "oajournal-security.json.gz",
+    "sha256": "d55ca87032792195c0fa4ee64fe737958dd7dfb89cef0fc73df1d7b11df2f9d9"
+  },
+  {
     "file": "oawork-ai.json.gz",
     "sha256": "8ba6a6708860dea7ac9a89358a89cb5d9b18bc5e580209c8d7811d97810876d8"
   },
