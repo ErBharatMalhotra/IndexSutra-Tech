@@ -1170,5 +1170,133 @@
   {
     "file": "wdentity-mobile-f.json.gz",
     "sha256": "ae5bc987bb15f3573f593d1ec8dbcca84468ff3759d31308e5270c3fdf93713f"
+  },
+  {
+    "file": "wdentity-productivity-0.json.gz",
+    "sha256": "ed5750370e1d5fd788dd9d9ed03f77d7d20eca6e728aa072aaffc8f8eb101ee9"
+  },
+  {
+    "file": "wdentity-productivity-1.json.gz",
+    "sha256": "ac4d7fac723ef9329b10cf242fe3dd1a0eaa0138f6c938054bcd6868b4105b79"
+  },
+  {
+    "file": "wdentity-productivity-2.json.gz",
+    "sha256": "0d851e776e5afe282fb664b29ab395e375c74451826b0a291e8209552d3df4c7"
+  },
+  {
+    "file": "wdentity-productivity-3.json.gz",
+    "sha256": "d755f1766cef5c75e53c70871ed38c2a640eea5dd0e3350f0ed267b8e23c1fb5"
+  },
+  {
+    "file": "wdentity-productivity-4.json.gz",
+    "sha256": "ffd903101ec74d8b53fd7ce3f39fa1063cf88c6267f2542ba427683f51620000"
+  },
+  {
+    "file": "wdentity-productivity-5.json.gz",
+    "sha256": "19ccede866b025c87d659abc4567f517ad2e7830afcda073df9ba8c3bf8d7d16"
+  },
+  {
+    "file": "wdentity-productivity-6.json.gz",
+    "sha256": "cd06af4abce57560e6f5e4cde220a743a5e6f1a738acc41628e8d6db515f4696"
+  },
+  {
+    "file": "wdentity-productivity-7.json.gz",
+    "sha256": "a579a5fe35ad46c3876c9fba8bec1ccf496c18f293c87d71136062e3771737f2"
+  },
+  {
+    "file": "wdentity-productivity-8.json.gz",
+    "sha256": "e3a63149a3bbe98413592173c804360e3f2288ac14847595d73ad0f66c86cbbd"
+  },
+  {
+    "file": "wdentity-productivity-9.json.gz",
+    "sha256": "f5162c2c5340a10a1f2e170a07315f5655825f5e16c244d37a4f524c3102d735"
+  },
+  {
+    "file": "wdentity-productivity-a.json.gz",
+    "sha256": "6c2c70c11ab05bffdc11cf5b802ec2529b77f4dabc02d073b2e4fa24031a99f5"
+  },
+  {
+    "file": "wdentity-productivity-b.json.gz",
+    "sha256": "5e9528e2252806504c90605e052f8e8e710f61274635bb5093b6f58b29ca7235"
+  },
+  {
+    "file": "wdentity-productivity-c.json.gz",
+    "sha256": "398beb363fb326741da5e5768c70bff348982f65e1399453e83d2c26ebad310a"
+  },
+  {
+    "file": "wdentity-productivity-d.json.gz",
+    "sha256": "0046dbb1fbdc539c617a15af3103c9c52ab8857234240d705e016be7cc7a623a"
+  },
+  {
+    "file": "wdentity-productivity-e.json.gz",
+    "sha256": "05c2e21aa37b22bc81fa42636e09a80ff95fb0227a7a49cf60c4ae9b98b452ad"
+  },
+  {
+    "file": "wdentity-productivity-f.json.gz",
+    "sha256": "0d5be68758613cbcdb48966ab6f321ab6fdcd9272ee5b88dce36da49c417f022"
+  },
+  {
+    "file": "wdentity-security-0.json.gz",
+    "sha256": "9f4fb187cbe44b1a3054f4102733554fd6927ef3c349452e8eaef12553ab172b"
+  },
+  {
+    "file": "wdentity-security-1.json.gz",
+    "sha256": "6ea286ca523e23b90d402cface1d9ed023a6c137966494f96d7413d8a101f951"
+  },
+  {
+    "file": "wdentity-security-2.json.gz",
+    "sha256": "2b68ad18b04c8a7097619a49a4b63d71c4b94f4fde3811b2cae4a6ec0b2bb606"
+  },
+  {
+    "file": "wdentity-security-3.json.gz",
+    "sha256": "02e1da5059fe84eefc45f3ee32168594450a0382da55e7936592f0a18700b635"
+  },
+  {
+    "file": "wdentity-security-4.json.gz",
+    "sha256": "afeb8f3e23c0908d329ca01634aad7cdcd656b146e69c0b9ba86e03f30d494d9"
+  },
+  {
+    "file": "wdentity-security-5.json.gz",
+    "sha256": "48df483f3844706df04d31069fbf31ef6c422a35c1b502b44d1681ce4bb38989"
+  },
+  {
+    "file": "wdentity-security-6.json.gz",
+    "sha256": "d0134642faaa6703ae0600668e71642c4322e7ac33f96b3f2966a22403742bb1"
+  },
+  {
+    "file": "wdentity-security-7.json.gz",
+    "sha256": "7f2729b44509ec7951d5c745bc61d3f7a79d6e80cc214ccaf437c1e628d4ca38"
+  },
+  {
+    "file": "wdentity-security-8.json.gz",
+    "sha256": "4fab64bb819ebf98f2f5b75abb51ad821b4dad420d1ab95ab3a84f01bef6320e"
+  },
+  {
+    "file": "wdentity-security-9.json.gz",
+    "sha256": "21b530a9d337628fc7aff410333fecc099e13f0e15ae26b063fd1941c6108318"
+  },
+  {
+    "file": "wdentity-security-a.json.gz",
+    "sha256": "ffbe985259ec537937f7349a54fd83aed00e7d41cee1b59a212d0fdbbecd35b9"
+  },
+  {
+    "file": "wdentity-security-b.json.gz",
+    "sha256": "2efd020d76067fe74fe9d000763ccb3852bc20d3f3e24da2e4a93028b0d961db"
+  },
+  {
+    "file": "wdentity-security-c.json.gz",
+    "sha256": "5f0f55bad5ae3c8dcb4020f3bcd6d1718f4b968a92812b87997d1a13b6ce5345"
+  },
+  {
+    "file": "wdentity-security-d.json.gz",
+    "sha256": "62248077763efce40e7ee133222316064374c75d6f8287522165d23eb14a2862"
+  },
+  {
+    "file": "wdentity-security-e.json.gz",
+    "sha256": "751aff046b647c3cfd796377a3168448e050a428820e48bec9766b13cb9edac2"
+  },
+  {
+    "file": "wdentity-security-f.json.gz",
+    "sha256": "09bace8fa405e83332025aa706d00451c5709a0cde8cc077d783ee59acf65efe"
   }
 ]
