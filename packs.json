@@ -116,6 +116,50 @@
     "sha256": "b9d3a92070d659aeca3224639c4d448b536058e84685e78a05b3f457f50ee361"
   },
   {
+    "file": "ccarticle-ai.json.gz",
+    "sha256": "4ed54819e390c5bdd04390758327ef6b854b097072a583286aee277a59805379"
+  },
+  {
+    "file": "ccarticle-business.json.gz",
+    "sha256": "f77090ea917e25298cf7f834e48e237b834c9b0115e5c26c92b3e0cfc121f256"
+  },
+  {
+    "file": "ccarticle-data.json.gz",
+    "sha256": "b7f4d83ed26faa697437e8adc6675b0000f7fe69db7efe3b40bb3e9fed351eea"
+  },
+  {
+    "file": "ccarticle-design.json.gz",
+    "sha256": "67cd74843f626ac7884da7d23dd8b209fb7fb948aa132b797d2235b73487f0b8"
+  },
+  {
+    "file": "ccarticle-development.json.gz",
+    "sha256": "a92042f083a28f7054b568a8bb2ca4c23c485befae97db0380d37b78f03b538a"
+  },
+  {
+    "file": "ccarticle-finance.json.gz",
+    "sha256": "a02f1e23adc719c2dd2fa66b988afd3521b92680504a17c6d0d214f8354d58f2"
+  },
+  {
+    "file": "ccarticle-gaming.json.gz",
+    "sha256": "2bc77a8dfd557f8c2ee9499cbec381921b57ed7fb764db89aaef620ecba80a45"
+  },
+  {
+    "file": "ccarticle-infrastructure.json.gz",
+    "sha256": "d6953feba7cfa21e496bd3cbd652d4eef55a378de537437f793fe7be096d1877"
+  },
+  {
+    "file": "ccarticle-mobile.json.gz",
+    "sha256": "043f498cdc7c09f1055c33959de3ee96bef865a09573d26fbb41facd45ce41c6"
+  },
+  {
+    "file": "ccarticle-productivity.json.gz",
+    "sha256": "9eccee95f7c09106f40fda5db3eb1fa240e81b1538fe83019d71bf37443b9c83"
+  },
+  {
+    "file": "ccarticle-security.json.gz",
+    "sha256": "c5dea3260f8bcf4c158f0fff00c4455a8dee14a9dbde19599eab763bddcd1e83"
+  },
+  {
     "file": "debian-ai.json.gz",
     "sha256": "f82b7f9b810ce9fc63490cf81bcb4598e5f9931dd09ecd0b9745a7e14df2fd0c"
   },
