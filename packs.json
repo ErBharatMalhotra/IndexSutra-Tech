@@ -288,6 +288,46 @@
     "sha256": "4930213d5069cbadd2f2653d5e6d410d413dd9d405cf03c6c7227ac67695bbf0"
   },
   {
+    "file": "oawork-ai.json.gz",
+    "sha256": "8ba6a6708860dea7ac9a89358a89cb5d9b18bc5e580209c8d7811d97810876d8"
+  },
+  {
+    "file": "oawork-business.json.gz",
+    "sha256": "8f2b92d73baeb2d8bde48a645fdc9a71df1e423a82d3c3ab292bf1e89a1b80a7"
+  },
+  {
+    "file": "oawork-data.json.gz",
+    "sha256": "2896a57fdfbb9d69065a1baca27b5ec65252c07d9df2451322cd9adf231e7dc7"
+  },
+  {
+    "file": "oawork-design.json.gz",
+    "sha256": "1bc235cb6c3e9f9e4a5d8b7518524206e1cc79c10600cccd178adc2c060cfb04"
+  },
+  {
+    "file": "oawork-development.json.gz",
+    "sha256": "a5a438f7df40271e851e225a8734497408f7f4b328bfccee540dc78286736778"
+  },
+  {
+    "file": "oawork-finance.json.gz",
+    "sha256": "9c38578e3d433d9d722fe8ea5930dc39bf73d35d950ddf8b981f34371b821fdc"
+  },
+  {
+    "file": "oawork-infrastructure.json.gz",
+    "sha256": "d4bc8a98b86dc8108464ee529c2614f5c5e5ffa11e568746596ec65a5e69863d"
+  },
+  {
+    "file": "oawork-mobile.json.gz",
+    "sha256": "d8549c2236bb21dc43018633eb853d74855466d7d73a0601ec445cf0a9d5b5ac"
+  },
+  {
+    "file": "oawork-productivity.json.gz",
+    "sha256": "6ba9742d12686e73d2fed056814446f5386b8d1f1d492f74cf5e6b8c340aeb05"
+  },
+  {
+    "file": "oawork-security.json.gz",
+    "sha256": "a6488de44a5f7c0e7f779a55f83dcf68649fc073a899fff8a12f52122df06b10"
+  },
+  {
     "file": "olwork-ai.json.gz",
     "sha256": "f5bd2e502e1b3adbf3d3e3e701c83faaa9cdb3493417b4f8a5591af4b8d35449"
   },
