@@ -192,6 +192,18 @@
     "sha256": "e0ec2c3cc5e7d13e1581b87df5ef3bfc8aeed5320a9e4199ee1fb48210c3fbca"
   },
   {
+    "file": "godot-design.json.gz",
+    "sha256": "35167532b371443b55115bfdbae45512a5d8dc64ee3a74de88c27dacfd26ee28"
+  },
+  {
+    "file": "godot-development.json.gz",
+    "sha256": "23afd45f18a5f0c0a1cbe6fb0c1825e98188499e55c75f01e01e67b80f484648"
+  },
+  {
+    "file": "godot-gaming.json.gz",
+    "sha256": "5394ad8dada123b8aa1521a0eb1359bd225e840e8ce6343d6aa89b234a8bf826"
+  },
+  {
     "file": "ietf-rfc-data.json.gz",
     "sha256": "d529a261067a23ba90f2b138a08d622ce6c06b6d57d7959829b6f94443577c04"
   },
