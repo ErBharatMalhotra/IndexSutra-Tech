@@ -160,6 +160,34 @@
     "sha256": "c5dea3260f8bcf4c158f0fff00c4455a8dee14a9dbde19599eab763bddcd1e83"
   },
   {
+    "file": "cran-ai.json.gz",
+    "sha256": "127a29f065acb821771a050118ee972154cad3723c17f97c39c9d3fe50c3fb51"
+  },
+  {
+    "file": "cran-business.json.gz",
+    "sha256": "4ad9755c20ccebae48cb0ca2c141ebbb0f9909b004fe2d0b592b65c986ecf806"
+  },
+  {
+    "file": "cran-data.json.gz",
+    "sha256": "67f5dd1ca439bd25ac29a382eaf1ab2852fdc878262beead7612e2772ac07331"
+  },
+  {
+    "file": "cran-design.json.gz",
+    "sha256": "cd4a725a34165cdbd954755f2309bccc300b85178c3c162c62138b4e88a41aad"
+  },
+  {
+    "file": "cran-development.json.gz",
+    "sha256": "9667e4589fe9a95be6a7c72b428d9c8e6968516a4772f415b163a13eddaa0626"
+  },
+  {
+    "file": "cran-finance.json.gz",
+    "sha256": "bd6c0e1a8b77f9a3629f3fd05974276a1d3c683fc5c4e180c94aac070b9bd362"
+  },
+  {
+    "file": "cran-infrastructure.json.gz",
+    "sha256": "099cab0441fa725a54c62775ebaf64aea6f704b2db66de71bc8aaa95faf65c18"
+  },
+  {
     "file": "debian-ai.json.gz",
     "sha256": "f82b7f9b810ce9fc63490cf81bcb4598e5f9931dd09ecd0b9745a7e14df2fd0c"
   },
