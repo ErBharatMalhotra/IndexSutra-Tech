@@ -932,6 +932,134 @@
     "sha256": "7c187e5b44f044d1a9894757de6a307d19cdf7a69dd5295ae9e5e2d23b99371e"
   },
   {
+    "file": "hf-datasets-0.json.gz",
+    "sha256": "5e7130bb2b0d2541035d3e2f22800eb2d8f4c49c94dc4a42ac2ff1bcf974c6c1"
+  },
+  {
+    "file": "hf-datasets-1.json.gz",
+    "sha256": "187bf82d90515af21a0ec5e7ab36e4780877a8b5b41f57494629d1636fabad8d"
+  },
+  {
+    "file": "hf-datasets-2.json.gz",
+    "sha256": "a32a1c4a8b338ad081405293b608338175a1a8162e127943b2118434710518a4"
+  },
+  {
+    "file": "hf-datasets-3.json.gz",
+    "sha256": "81a8f8206d6bc9e8e71d96f5b656a8e165bf433080e2ec433881f58eaf4eb04b"
+  },
+  {
+    "file": "hf-datasets-4.json.gz",
+    "sha256": "876fe0de70e402db7e84fc1ca50e1e1fe73249e531cfb597e61e20196b04aee6"
+  },
+  {
+    "file": "hf-datasets-5.json.gz",
+    "sha256": "37115ef926a91f1670f453a858e8ceed1292c3bd0c3a492174ff614bfed04c1e"
+  },
+  {
+    "file": "hf-datasets-6.json.gz",
+    "sha256": "c45d3722b5271097f7b601e895084e50f072493e4add88af302a3867127a64f2"
+  },
+  {
+    "file": "hf-datasets-7.json.gz",
+    "sha256": "b6829e27288b6c35fb93dbe9de3ef0956ddde59e2fe784cd295934baed4df867"
+  },
+  {
+    "file": "hf-datasets-8.json.gz",
+    "sha256": "bee53f2268f9bd37d209fb55eab67cdca9a1162031f8cf503ebd54e24a51abc8"
+  },
+  {
+    "file": "hf-datasets-9.json.gz",
+    "sha256": "983411586599ebeb63594b693c8c1f08f70715a38033a7bed898db69b21be5e1"
+  },
+  {
+    "file": "hf-datasets-a.json.gz",
+    "sha256": "5de657c115564b0dc8a671ebd15e6913e9b88a08c1e9c068d9cd245bf906efb9"
+  },
+  {
+    "file": "hf-datasets-b.json.gz",
+    "sha256": "d1feddcfd56c7fe95b7e34bb3d4d23e3f26e980df18f5c2a98ffc0275e9e4afe"
+  },
+  {
+    "file": "hf-datasets-c.json.gz",
+    "sha256": "56ab4e05b8c50fb4facd60b287beb055123f2d6f0ace9c9aa88d6bbed8692298"
+  },
+  {
+    "file": "hf-datasets-d.json.gz",
+    "sha256": "7e166c9e68c85dd872d02f24fdeefd9441c5de341b22e1b6c8e5838f19489e28"
+  },
+  {
+    "file": "hf-datasets-e.json.gz",
+    "sha256": "8830d74d1f0352cc40e9c2ec8a75f61e47fc4268d487ec61740c576a5b3bca2c"
+  },
+  {
+    "file": "hf-datasets-f.json.gz",
+    "sha256": "434008780296fd407100273bf380d8cadb1978a55745974c19fcef26e01432ec"
+  },
+  {
+    "file": "hf-models-0.json.gz",
+    "sha256": "7b44b7dfbf617e82e24db156d159a731410bde3326ae1bb4a32d919cbfaf7bab"
+  },
+  {
+    "file": "hf-models-1.json.gz",
+    "sha256": "9d584f50cc50450448e511ab6392ff8e814450ab43d98df936bcdcfb4e3a95a4"
+  },
+  {
+    "file": "hf-models-2.json.gz",
+    "sha256": "7615893210b954d70f5e142ddad9c071a01d54dc4c4ef3866b2a35e97bcb1422"
+  },
+  {
+    "file": "hf-models-3.json.gz",
+    "sha256": "0641735bef9b5e4773610f0801c55ceb6e668060b9432dc024d8c1ce3a8a2ead"
+  },
+  {
+    "file": "hf-models-4.json.gz",
+    "sha256": "e1f5293806d5f31123f3342434b1c1c4d23588b316f95c4d0b892d962bfe1641"
+  },
+  {
+    "file": "hf-models-5.json.gz",
+    "sha256": "70b5b6fddc3e98977e304bc8019c9716a65d262702b7aaee30231662a42c9aa4"
+  },
+  {
+    "file": "hf-models-6.json.gz",
+    "sha256": "2d14624d1706e10ad0dde36f1926fbc89e6f8dcc97a926d2cbff47c89adf301f"
+  },
+  {
+    "file": "hf-models-7.json.gz",
+    "sha256": "747cd3966f9f293a760c513637ce18c1004cb78e95ce01c2336f9d831fcfd5ab"
+  },
+  {
+    "file": "hf-models-8.json.gz",
+    "sha256": "a1e69075b4467bfa0c65f0225e1fbb4186008b5f38dc22ef18984f8b7cc3e14e"
+  },
+  {
+    "file": "hf-models-9.json.gz",
+    "sha256": "45fb6c2872b4b0ba88574e18465780df121da6b2eb6433a6a74e750af76d52af"
+  },
+  {
+    "file": "hf-models-a.json.gz",
+    "sha256": "42cd076b8104f1fe7440e89991397fcdee40de349258a49dfd45935eb3076892"
+  },
+  {
+    "file": "hf-models-b.json.gz",
+    "sha256": "ef346ffbccc4a7e6997cbd3e6b1743576e57781b0359a0ff2318cb8b9898f967"
+  },
+  {
+    "file": "hf-models-c.json.gz",
+    "sha256": "076ddff5118677c2b704b8ddfdf7af385a15bbf1105e583b9a56de1411d7e560"
+  },
+  {
+    "file": "hf-models-d.json.gz",
+    "sha256": "00f6eca544acaa7b44dcee8dcee56b8077ffeaf17f54c5df26926f275655dcc6"
+  },
+  {
+    "file": "hf-models-e.json.gz",
+    "sha256": "5d1bf6dbb970a58fbc92e5dc9d5ed6551976f505a3f6f08ab9ae7a6dae1e3b2a"
+  },
+  {
+    "file": "hf-models-f.json.gz",
+    "sha256": "74d509e1b813d28c081451f5c7842c44a37d5a0c220378f2ead0eb165933a87c"
+  },
+  {
     "file": "ietf-rfc-data.json.gz",
     "sha256": "d529a261067a23ba90f2b138a08d622ce6c06b6d57d7959829b6f94443577c04"
   },
