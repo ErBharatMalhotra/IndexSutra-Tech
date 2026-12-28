@@ -868,6 +868,70 @@
     "sha256": "5394ad8dada123b8aa1521a0eb1359bd225e840e8ce6343d6aa89b234a8bf826"
   },
   {
+    "file": "gomod-development-0.json.gz",
+    "sha256": "0be99e47e4dca2395175bdfcd8bab2d5238d936db84fd331d1df8592d003e3dd"
+  },
+  {
+    "file": "gomod-development-1.json.gz",
+    "sha256": "be24c59d6eb2b0df595aacb17b49aee1946b65e2c5d0225889c04cc3f8178219"
+  },
+  {
+    "file": "gomod-development-2.json.gz",
+    "sha256": "03255713c9f80c76fbca4734eb65f1939ce4c61a505a8aa1b76b6bde183d6501"
+  },
+  {
+    "file": "gomod-development-3.json.gz",
+    "sha256": "d6f74a63c5b3d8b2b665ec75e977dbc9d8640ea6dd19c3282b2266dd111a8d09"
+  },
+  {
+    "file": "gomod-development-4.json.gz",
+    "sha256": "f2aeec2f75811df0b7ea83e0ec1e0b6a8883897954a09ba7c84c8128fa184438"
+  },
+  {
+    "file": "gomod-development-5.json.gz",
+    "sha256": "cad80761592673231cd344515485cff6b905404614c72608c031f057cfba9c85"
+  },
+  {
+    "file": "gomod-development-6.json.gz",
+    "sha256": "85349f2717f16c527ed3da76d32a0de6a0bdbe7d30c65e454fa83d4ba6744363"
+  },
+  {
+    "file": "gomod-development-7.json.gz",
+    "sha256": "4008e9e6e431852e28d06edaa46daa2df1f802f0f20829a49bff0e1260e14c16"
+  },
+  {
+    "file": "gomod-development-8.json.gz",
+    "sha256": "441b7e6b26b82a4b003835277119627e9f56be1d6c08b1166279512f6712d725"
+  },
+  {
+    "file": "gomod-development-9.json.gz",
+    "sha256": "42830df84873d431aa9e6cb61e27a1c08684a26cba99ee36267e40e11db2552c"
+  },
+  {
+    "file": "gomod-development-a.json.gz",
+    "sha256": "4ab317327565bcc4ed27b6f44342f56dde8cee88f1f94ac77e80aa3a77617d95"
+  },
+  {
+    "file": "gomod-development-b.json.gz",
+    "sha256": "9998efb9db38eeaeb196570ee66f7417daeeee7af9bdd98a90db0884a388d8c2"
+  },
+  {
+    "file": "gomod-development-c.json.gz",
+    "sha256": "71c3afb75b1b0c6377276ebd489b4d8d38e17f3f4c687cce600d19b05f0ffbea"
+  },
+  {
+    "file": "gomod-development-d.json.gz",
+    "sha256": "e488e536eed64c46080c47d30c6dc236d83fcfa6f01f48ccb9075f102dc5fab5"
+  },
+  {
+    "file": "gomod-development-e.json.gz",
+    "sha256": "32404d280453dc6955e211633b081f2be7c14357cc60a299c304b3c913488a9f"
+  },
+  {
+    "file": "gomod-development-f.json.gz",
+    "sha256": "46bfeca785d8bf7e1554ce9b2f41b65bb2e61f0b0a8630c9e2c7afc2c4b10e53"
+  },
+  {
     "file": "ietf-rfc-data.json.gz",
     "sha256": "d529a261067a23ba90f2b138a08d622ce6c06b6d57d7959829b6f94443577c04"
   },
