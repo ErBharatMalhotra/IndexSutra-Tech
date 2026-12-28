@@ -888,6 +888,70 @@
     "sha256": "f51c7ee70a11c89c4be8f363e5763986d10471138f65f4e8b97eeccbd0951896"
   },
   {
+    "file": "member-business-0.json.gz",
+    "sha256": "9de1bd8983e069974c65d13c1f5069f49b6053c164ec3e88a50913eef53d8052"
+  },
+  {
+    "file": "member-business-1.json.gz",
+    "sha256": "63650d32714604e8b050cf1ae5646e6c4a554d7014931725ad45c23df2ca680e"
+  },
+  {
+    "file": "member-business-2.json.gz",
+    "sha256": "a904e2f0d35ed052df3ec061828b915fd5513a77eb5d1df42c1f8464a8ddbc33"
+  },
+  {
+    "file": "member-business-3.json.gz",
+    "sha256": "7750f87175aec26638c0e187c9001e320a099b32d530b62e347b2745e1683086"
+  },
+  {
+    "file": "member-business-4.json.gz",
+    "sha256": "290d5b06fb1a80915ee72e182c98607c40217da03a4d8a23c1d2252f3dc950fe"
+  },
+  {
+    "file": "member-business-5.json.gz",
+    "sha256": "af1e390f3c69f9841753dae8f025fc1f618f2ce0170af1619584d7d29b04f728"
+  },
+  {
+    "file": "member-business-6.json.gz",
+    "sha256": "9d4fe0245ab2aaad8bf9d6a057f13add500deacc729fd96ab48b6149fec14239"
+  },
+  {
+    "file": "member-business-7.json.gz",
+    "sha256": "58d1a9dfb706393b34db178960e652c56d410f5b2d74753c5198f3df464b8309"
+  },
+  {
+    "file": "member-business-8.json.gz",
+    "sha256": "f8027381234177a6df84f496af7b524cd2087cb7c8b5cd8106528244672c3019"
+  },
+  {
+    "file": "member-business-9.json.gz",
+    "sha256": "9d2986f36c7613b8924d632cd8c097d2228a05a1eb891fed724a1aba7dc2a235"
+  },
+  {
+    "file": "member-business-a.json.gz",
+    "sha256": "73b02d82f8185e408c28f28ed745cbaec215c6a07d97f4a2c24abfd4af84a20b"
+  },
+  {
+    "file": "member-business-b.json.gz",
+    "sha256": "63622640f584e4418f225dfbfa52ff02db80df249f737affeb06071924ac15df"
+  },
+  {
+    "file": "member-business-c.json.gz",
+    "sha256": "32599ae39dd68d1e2a0e453ea3d79348405a90afc31be043916bd728256e6c6a"
+  },
+  {
+    "file": "member-business-d.json.gz",
+    "sha256": "97245fe5a8df631b7b9814c4cfaa2126a09e9c7701178974101c605871c4481c"
+  },
+  {
+    "file": "member-business-e.json.gz",
+    "sha256": "27a3997389f42cf019bc4438653a32452ce8953d92853f83f65066d95acda49c"
+  },
+  {
+    "file": "member-business-f.json.gz",
+    "sha256": "a991c90576f069578bc6821deb5a1d9ccb58991d9039a8ca2aeefb1ff8f192d0"
+  },
+  {
     "file": "nvd-2002.json.gz",
     "sha256": "46c26981f48852f5ced515a31bfd3abeebdcec9c0c781dd3fb356c5f5d4776e5"
   },
