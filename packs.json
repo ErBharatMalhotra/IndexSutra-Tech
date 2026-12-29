@@ -1148,6 +1148,50 @@
     "sha256": "a991c90576f069578bc6821deb5a1d9ccb58991d9039a8ca2aeefb1ff8f192d0"
   },
   {
+    "file": "npm-ai.json.gz",
+    "sha256": "4aeb59ed2091016101638bc47708ae0e3dacc66ff11ea3daf6c379c32e9ce712"
+  },
+  {
+    "file": "npm-business.json.gz",
+    "sha256": "0f198bd6cc15a4abdc944c44c0bf60029f9c3aefffc6f6b0129738cb07ab0a9b"
+  },
+  {
+    "file": "npm-data.json.gz",
+    "sha256": "8df25b003c365d70b4fd7e9ef0772d097b08017630a9475fd44e6aedbbd5db59"
+  },
+  {
+    "file": "npm-design.json.gz",
+    "sha256": "c255d12a79e6b9cc6acc9a68353ff639a4dfe43722433882efcaa4a4f6d85a0a"
+  },
+  {
+    "file": "npm-development.json.gz",
+    "sha256": "fcf59299066c2a6abd416cd888a2247d680c43f536f4ae2ca0db9d0acc8f52b7"
+  },
+  {
+    "file": "npm-finance.json.gz",
+    "sha256": "bcb5906ad8dc47ae2c3e730d797cd719ade4e6d39cac5c18f74beb9763ce61a2"
+  },
+  {
+    "file": "npm-gaming.json.gz",
+    "sha256": "0235fd8f49b19a37088a931e8496a5dea15bfacfbcc5be6c45be88995a99e082"
+  },
+  {
+    "file": "npm-infrastructure.json.gz",
+    "sha256": "4152799605bff165e920acc14ec3f4593d2b895cc7881f16371ed87ed34f56e2"
+  },
+  {
+    "file": "npm-mobile.json.gz",
+    "sha256": "88c45a7904b99ff6f281daf3941c16856cc69468628031c365268896b7027297"
+  },
+  {
+    "file": "npm-productivity.json.gz",
+    "sha256": "b94cf9a28a72ce38212db9097d7044edb0a32a4da9dd01ea737b48df36a6d6dd"
+  },
+  {
+    "file": "npm-security.json.gz",
+    "sha256": "3042cb304ee035e64b471f9ac138c95ba67463f8912179a46054b06845f26ddd"
+  },
+  {
     "file": "nvd-2002.json.gz",
     "sha256": "46c26981f48852f5ced515a31bfd3abeebdcec9c0c781dd3fb356c5f5d4776e5"
   },
