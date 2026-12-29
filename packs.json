@@ -1084,6 +1084,10 @@
     "sha256": "f51c7ee70a11c89c4be8f363e5763986d10471138f65f4e8b97eeccbd0951896"
   },
   {
+    "file": "izzy-mobile.json.gz",
+    "sha256": "2ee0b1df990c175e6505babadb2b6ec0dca626fe35c9c8e41ddfa3cd78d23699"
+  },
+  {
     "file": "member-business-0.json.gz",
     "sha256": "9de1bd8983e069974c65d13c1f5069f49b6053c164ec3e88a50913eef53d8052"
   },
