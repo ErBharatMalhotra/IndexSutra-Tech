@@ -129,7 +129,7 @@
   },
   {
     "file": "ccarticle-design.json.gz",
-    "sha256": "f0c6bf04b3d9b9fd8518a631e1c872faab6ae30c2092457dcc4f78c964eb4edb"
+    "sha256": "ab617a5386a24d738cd2f3c04841edb65352dc06164bd550f1b4b89dd87e5fe3"
   },
   {
     "file": "ccarticle-development.json.gz",
@@ -1060,6 +1060,10 @@
     "sha256": "74d509e1b813d28c081451f5c7842c44a37d5a0c220378f2ead0eb165933a87c"
   },
   {
+    "file": "iana-media-development.json.gz",
+    "sha256": "dc21f25c16c713c2a6e2624ae1952acc11d849bbe386ee0d60e40a415c3ecc6b"
+  },
+  {
     "file": "ietf-rfc-data.json.gz",
     "sha256": "d529a261067a23ba90f2b138a08d622ce6c06b6d57d7959829b6f94443577c04"
   },
@@ -1289,7 +1293,7 @@
   },
   {
     "file": "oawork-business.json.gz",
-    "sha256": "ba862e99a9e53dfb1200be73237cd77a9018115de0a557e87d372529db2d8c12"
+    "sha256": "ad8f4cc34687728bd30176d351347f3212f41f26e46a3b7f78983b780dbc29c2"
   },
   {
     "file": "oawork-data.json.gz",
@@ -1317,7 +1321,7 @@
   },
   {
     "file": "oawork-productivity.json.gz",
-    "sha256": "7478b104fe35653acf0b0bc1ba85f32cba8bd81264520c2ef69b15a6545a3ee7"
+    "sha256": "b9762b0dc307761a74cdf80cb04e919ab98cccd71efb4cec39e4af49afc76c74"
   },
   {
     "file": "oawork-security.json.gz",
