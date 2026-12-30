@@ -856,6 +856,30 @@
     "sha256": "843d9015cdc8e2c78f365f9e21cae69dd99668a51bae2da3535a890349ed81bc"
   },
   {
+    "file": "flathub-design.json.gz",
+    "sha256": "a5c594a636ba871805a1287749d99c308dd3a05d7313be7487a05c5c624c2f00"
+  },
+  {
+    "file": "flathub-development.json.gz",
+    "sha256": "b4c945778c787ae07c887243d3bc4a7ba976311d47b2441cf0b66d718d4dd66f"
+  },
+  {
+    "file": "flathub-finance.json.gz",
+    "sha256": "771498d6b63e89b2f247c743c44046aae450c1fabb1649cfb0121032ec2cb560"
+  },
+  {
+    "file": "flathub-gaming.json.gz",
+    "sha256": "9408f7913b31d04ffd9498f5ee9c3182c06af63a13c354cb832caff3caf98e54"
+  },
+  {
+    "file": "flathub-infrastructure.json.gz",
+    "sha256": "efc3c5ecc8500e349edcc2dfa2852382d8a0b192469ee160404ca643a2bd62fc"
+  },
+  {
+    "file": "flathub-productivity.json.gz",
+    "sha256": "4e4c5167751d0e73cbe7097e1f711969cb8e39d91e6caf361a99cc74252895f3"
+  },
+  {
     "file": "godot-design.json.gz",
     "sha256": "35167532b371443b55115bfdbae45512a5d8dc64ee3a74de88c27dacfd26ee28"
   },
