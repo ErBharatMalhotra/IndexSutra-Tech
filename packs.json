@@ -1516,6 +1516,10 @@
     "sha256": "65aafc7c792c8a8cea277840b7b07d096a20ee8d1a21c067cb1a8aaafca8ffaa"
   },
   {
+    "file": "wb-countries-finance.json.gz",
+    "sha256": "b238266cba60790cc2646b6bb52e09ce2237c8a8a928830d56ca8f8ae4647f62"
+  },
+  {
     "file": "wbcat-business.json.gz",
     "sha256": "14f7696a15b917615283f8a4c2af4f4125b660260bb90f2bf522f9f09586c6b4"
   },
