@@ -1112,6 +1112,70 @@
     "sha256": "2ee0b1df990c175e6505babadb2b6ec0dca626fe35c9c8e41ddfa3cd78d23699"
   },
   {
+    "file": "mcp-registry-0.json.gz",
+    "sha256": "e087d9b1d0391840086243ce265bbcedc0673a90817e341927f9d724f6293457"
+  },
+  {
+    "file": "mcp-registry-1.json.gz",
+    "sha256": "3244646d959156315fd787fbb67137c77c0ea732765b72b40992a7bd6ce4ff6d"
+  },
+  {
+    "file": "mcp-registry-2.json.gz",
+    "sha256": "bfc25006d783aa39b5268fa5e7d54597af54c64670d53112ebe1e57f0e9c8d2b"
+  },
+  {
+    "file": "mcp-registry-3.json.gz",
+    "sha256": "32d014b6499e8ef1f374c9d7d69542ff3c8f335f80143ac659dccb45a6fa5da4"
+  },
+  {
+    "file": "mcp-registry-4.json.gz",
+    "sha256": "e0241d2b1439c3d89d5db8acf076a75c6c49deddb9ebf109323aa63d587eccd1"
+  },
+  {
+    "file": "mcp-registry-5.json.gz",
+    "sha256": "e10b4300f32a40aa5fc20bf932fdd4887d24a0f5c66a3f43b184264519d5752e"
+  },
+  {
+    "file": "mcp-registry-6.json.gz",
+    "sha256": "c95fc1a78f9a3941d8adaa58749fba99bb4ad05a059de1bedc8532a54af24485"
+  },
+  {
+    "file": "mcp-registry-7.json.gz",
+    "sha256": "edbd6e0ddf21ea96820a9e9585046722bbd52e34ccaa30fb4425bf9717d04aa5"
+  },
+  {
+    "file": "mcp-registry-8.json.gz",
+    "sha256": "f2131ef017fb276f18033749cff45e4edeb3bc4563f016ed349ce6321d068339"
+  },
+  {
+    "file": "mcp-registry-9.json.gz",
+    "sha256": "9f392056e85c99045de49be251f3757b3e5392bed67e264ef3acaac19eafb1e6"
+  },
+  {
+    "file": "mcp-registry-a.json.gz",
+    "sha256": "b4e645c0f78073bf23fd76532e0c26bab6e717ff73bd7d9184e1bd98b829afb2"
+  },
+  {
+    "file": "mcp-registry-b.json.gz",
+    "sha256": "ee91112f0102538352eafb7edf8d75c705e9bbe24c3068ff8fa0346db664e1cc"
+  },
+  {
+    "file": "mcp-registry-c.json.gz",
+    "sha256": "9b440e4ca2f3702bac5bacee3015b5d6f0268d59cc5b7e62141ca62a47992f64"
+  },
+  {
+    "file": "mcp-registry-d.json.gz",
+    "sha256": "288c978ea3bf115482385c0e97e826694723fd6fd048f1e9693d0761ae570298"
+  },
+  {
+    "file": "mcp-registry-e.json.gz",
+    "sha256": "691e11f7ff60436e8558b989a3bc7892501465ed245b0c9f3651e7aa08a8c2fc"
+  },
+  {
+    "file": "mcp-registry-f.json.gz",
+    "sha256": "fc897f7d6555773eeb1a97b4cf9598dc2b979e64dc2620d549f1716789bfcb2a"
+  },
+  {
     "file": "member-business-0.json.gz",
     "sha256": "9de1bd8983e069974c65d13c1f5069f49b6053c164ec3e88a50913eef53d8052"
   },
