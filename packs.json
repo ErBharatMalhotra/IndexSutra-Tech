@@ -24,6 +24,70 @@
     "sha256": "e4298fbdebc8132c9a7390aad86e96570a31bef767bfb0bb35cb8c945667222a"
   },
   {
+    "file": "androidx-0.json.gz",
+    "sha256": "62a53096695af5fdc37b2a269d0e006fb22e2bfc192978490e66cbad490eea72"
+  },
+  {
+    "file": "androidx-1.json.gz",
+    "sha256": "f4b410ef3bd3ac91eeea5b187f1d7d1db3c27b7d8269ca9f9abbf626d13378a4"
+  },
+  {
+    "file": "androidx-2.json.gz",
+    "sha256": "0912fbcab4e8b9c038396e30fc94d23c7a99e5a6602c439d219230e48176297f"
+  },
+  {
+    "file": "androidx-3.json.gz",
+    "sha256": "94fda6e2b406b675f74626953e2af23c838b30cec5b1c69030cb2abb8c6b7dfc"
+  },
+  {
+    "file": "androidx-4.json.gz",
+    "sha256": "76b17e34811b012df36391b31f867e7970f65916911c6e54a7c945c8568f40b4"
+  },
+  {
+    "file": "androidx-5.json.gz",
+    "sha256": "3cdcd5e8981b0981f22ba962abc8788490e31d3c1d546b132f1723e2bec1a310"
+  },
+  {
+    "file": "androidx-6.json.gz",
+    "sha256": "57fb502ea224afb902fe3ecf7d327d591abde80aef381c6f75e6b47277d7a4c1"
+  },
+  {
+    "file": "androidx-7.json.gz",
+    "sha256": "1e563221be59f9e0705323a7b89a4a74046096c9df00c3476e260f49930f495d"
+  },
+  {
+    "file": "androidx-8.json.gz",
+    "sha256": "672dbe398504af0503efc0bc9d5c8854707c04551a8786a9f9f6f356182e38be"
+  },
+  {
+    "file": "androidx-9.json.gz",
+    "sha256": "4bffa5ef3c74957eb3403ee24eb33e5b686d856d34b96807fe86ab047ab70298"
+  },
+  {
+    "file": "androidx-a.json.gz",
+    "sha256": "6de636ac4287f36b6b590afe768619de7dffec3acc2a854192cb2df54299961a"
+  },
+  {
+    "file": "androidx-b.json.gz",
+    "sha256": "97083f9e0b308edcfb7937a254fd5e34aed0c4624fd6898fd8d0ae524c567575"
+  },
+  {
+    "file": "androidx-c.json.gz",
+    "sha256": "a00fd380747f10d77db2ddae50b0276ad6cc40a4d61df64405114751e8efcf44"
+  },
+  {
+    "file": "androidx-d.json.gz",
+    "sha256": "318ba54b2bfa121bc52f808f2ac9097da3e930a70a5b262a4cc1c53656713372"
+  },
+  {
+    "file": "androidx-e.json.gz",
+    "sha256": "598bd329127fd70423a062c683ad2feee0b58b643251f78d7a3321828196b721"
+  },
+  {
+    "file": "androidx-f.json.gz",
+    "sha256": "240b56c467be167e79ce0cf1c0158a578a8bcb7a00333d83bac05fa9b9e57f71"
+  },
+  {
     "file": "apisguru-ai.json.gz",
     "sha256": "c972457be28f68f167af776f322e89b7d4acea5aa040a7fb47c8cb218326838f"
   },
