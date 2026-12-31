@@ -1324,6 +1324,22 @@
     "sha256": "a991c90576f069578bc6821deb5a1d9ccb58991d9039a8ca2aeefb1ff8f192d0"
   },
   {
+    "file": "mit-ocw-business.json.gz",
+    "sha256": "93bc4a83e1c923c1ab01b49077bd122d1f1ae701d469349b02786c489e3cb3bf"
+  },
+  {
+    "file": "mit-ocw-design.json.gz",
+    "sha256": "4d4a1c9f9621b7b7e7114bbecf93ecaa86943eb612976c5f7fce7422933fa135"
+  },
+  {
+    "file": "mit-ocw-development.json.gz",
+    "sha256": "7256dfcfda00a56b57bb87a49d3b168d5f1486d958aba0da8caa15ed1064a952"
+  },
+  {
+    "file": "mit-ocw-finance.json.gz",
+    "sha256": "0813ffcb148bb52a80cb6a51b121a22d66d4faf6eb0993d3725a0464c2712ab2"
+  },
+  {
     "file": "npm-ai.json.gz",
     "sha256": "9dc395f485daa23bad72984668e54a6f571218ffeb3df8eb9ac72e37a4ae5b29"
   },
