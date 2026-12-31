@@ -3958,5 +3958,69 @@
   {
     "file": "wordpress-plugins-security-f.json.gz",
     "sha256": "ade084bee387dc893170d085523ec39e30cb036103e2a970384ddb92bd313b30"
+  },
+  {
+    "file": "wordpress-themes-0.json.gz",
+    "sha256": "01abe8a05124152daacbe91d868ed1bdbf8af0f023473e596adb7921b7026538"
+  },
+  {
+    "file": "wordpress-themes-1.json.gz",
+    "sha256": "e1f99b6e687a4976d8d0c546c70c731aa9904aed6890adcac59a8c72524bfdf5"
+  },
+  {
+    "file": "wordpress-themes-2.json.gz",
+    "sha256": "1594b954657b5e57d9693351fe6cb554d5b2a519eed9fefd42fd2559769ecb39"
+  },
+  {
+    "file": "wordpress-themes-3.json.gz",
+    "sha256": "ceba684b348e71ec2f5c737518f6e4cc58a65fcee5e7eb954b8892a409564c9d"
+  },
+  {
+    "file": "wordpress-themes-4.json.gz",
+    "sha256": "a67a574a5ef84dbfde50e94ceabbc21e10829bcbb8a00fde8649d4876e6f32e8"
+  },
+  {
+    "file": "wordpress-themes-5.json.gz",
+    "sha256": "24615c48fe915f27bd1780b593e272c3b061632d71ddbe99079fe1d9e992cedd"
+  },
+  {
+    "file": "wordpress-themes-6.json.gz",
+    "sha256": "3fafb78b7fb0b0f41ef21ba6b90075ca28ffc5e7d696980b2571a174df09d044"
+  },
+  {
+    "file": "wordpress-themes-7.json.gz",
+    "sha256": "dc06398c49d82d4524e650279ec5a9001034ce439ca73f50d915dfa03730de57"
+  },
+  {
+    "file": "wordpress-themes-8.json.gz",
+    "sha256": "fb1554ead5a186449fad486eed5066bfc29de785afad32b78eb5c3959ae38325"
+  },
+  {
+    "file": "wordpress-themes-9.json.gz",
+    "sha256": "f7f94046083a359c8be1ad16caf11035286d984b12d7d9bf9da8d69d06945a1c"
+  },
+  {
+    "file": "wordpress-themes-a.json.gz",
+    "sha256": "c94e1099c156cf6d918705f86c6490f9c2cadf3e615b7b73ce069a68e85c0b2c"
+  },
+  {
+    "file": "wordpress-themes-b.json.gz",
+    "sha256": "b27978b4092c84bbc21c49840c2d263addf6b3349e754f14faa265d20ce04e1b"
+  },
+  {
+    "file": "wordpress-themes-c.json.gz",
+    "sha256": "a3b4bd91175558e4a83103c58395ed5cad24b8cbf532864218acfc8b07b0bbc8"
+  },
+  {
+    "file": "wordpress-themes-d.json.gz",
+    "sha256": "b2063806f36c4527cfe48e4517997aadfb79cc5e037f99b589dd97dac0a69f3a"
+  },
+  {
+    "file": "wordpress-themes-e.json.gz",
+    "sha256": "b90635c7bee1c24d90a32db1e714c56478a9b78a9a6dd6d5d0c64dfe20521c95"
+  },
+  {
+    "file": "wordpress-themes-f.json.gz",
+    "sha256": "641c562feb634729e3bf802727ddfa7e24094471df2ac44f376fef3038c12fb2"
   }
 ]
