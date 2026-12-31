@@ -956,6 +956,70 @@
     "sha256": "1bafbadb55e4f1bef65dbc11a52496bbc5225bb9235102d01b38998e697b22f1"
   },
   {
+    "file": "google-fonts-0.json.gz",
+    "sha256": "a4c7575ce592e1700408071269d4149a4a3cf913a8e5292aedfd556bb52d87a1"
+  },
+  {
+    "file": "google-fonts-1.json.gz",
+    "sha256": "07a5e765139243435d2825f144ca5f1dd73fbcf6e3dcad5683dce421f7240d6b"
+  },
+  {
+    "file": "google-fonts-2.json.gz",
+    "sha256": "69b352f069c88740fce6898642e7439af3f469bca5aa2186a56a9b51e9a4332c"
+  },
+  {
+    "file": "google-fonts-3.json.gz",
+    "sha256": "d223a8c7f779c0d724cd198c68b2476e4123d6edd833c249722c9c35e5571f8c"
+  },
+  {
+    "file": "google-fonts-4.json.gz",
+    "sha256": "133927d2d1d478c1c9ec6c598167a08ea497b558c412f47e96e759a43a1c1c52"
+  },
+  {
+    "file": "google-fonts-5.json.gz",
+    "sha256": "d48f68a57f35edbfa4a5af7384ed4916b56ed645fbf591acb7a4002140a13e18"
+  },
+  {
+    "file": "google-fonts-6.json.gz",
+    "sha256": "c452b8cb0b5cc80dd97672ab3d52a2b8acb3ef7d5c122ad1ffc788a80c99b6f3"
+  },
+  {
+    "file": "google-fonts-7.json.gz",
+    "sha256": "7120e05064108db23b5154ac90ce6b8a29f5b7dd32d1f9a3fb67a1b29095ff9c"
+  },
+  {
+    "file": "google-fonts-8.json.gz",
+    "sha256": "9f27061c3d2f585433a7d6124c18d0ad7f185f9a4d4cb8cc31076e6984c3936e"
+  },
+  {
+    "file": "google-fonts-9.json.gz",
+    "sha256": "135c479e69d74f983071c69a5b9890f9fca8aaf1ba5d0a84c9108efca5b5b98b"
+  },
+  {
+    "file": "google-fonts-a.json.gz",
+    "sha256": "2f69a2479ea5fde68f1bb0fb2d055a7b85d6aa3375a58f06bf3519d10dad1bfd"
+  },
+  {
+    "file": "google-fonts-b.json.gz",
+    "sha256": "1e8d5208cd9aebbd6d73a61fed24ca45245c0cda0b90edabac13a1dc06207ec4"
+  },
+  {
+    "file": "google-fonts-c.json.gz",
+    "sha256": "e12456486ec3ddc5931a8bf89f04a3ec501c93d95b86bca790fe4fc7bdf9f139"
+  },
+  {
+    "file": "google-fonts-d.json.gz",
+    "sha256": "ae585475bd66b8d822db5cd0cad868d70a9e94b7d3233c6dfa05b767b19b9f03"
+  },
+  {
+    "file": "google-fonts-e.json.gz",
+    "sha256": "dd458b0904945abe5004638ec171ab8c1c90941e40d4fa534f4e3ef2b4015ee5"
+  },
+  {
+    "file": "google-fonts-f.json.gz",
+    "sha256": "834ab94787a947cb1265e80ee73edf68dfff56d64de46e45bcd6459d581ba034"
+  },
+  {
     "file": "ha-integrations-ai.json.gz",
     "sha256": "f5b23f21325abcbd55f70741100996094a5932c8b98a73a7cb75b4c922f50121"
   },
