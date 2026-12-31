@@ -1020,6 +1020,70 @@
     "sha256": "1bafbadb55e4f1bef65dbc11a52496bbc5225bb9235102d01b38998e697b22f1"
   },
   {
+    "file": "google-android-0.json.gz",
+    "sha256": "8ec68e1cbaac1ce353d8832257931f321b705d635b259ef941e5f94375059acf"
+  },
+  {
+    "file": "google-android-1.json.gz",
+    "sha256": "e5f557cfd4a2541a555da18d91b619868c2c341c98ee0a0f414ed526a506db85"
+  },
+  {
+    "file": "google-android-2.json.gz",
+    "sha256": "2aec053bd3fe205003f2c585cab424d027dd7cc9e3dc95dd2e1747505ff37b65"
+  },
+  {
+    "file": "google-android-3.json.gz",
+    "sha256": "913e67fcaf219e374f49021aaea53cc82502966daf8cab924f7ef44c5f3bc50f"
+  },
+  {
+    "file": "google-android-4.json.gz",
+    "sha256": "c7e91abb5a426f98dc751202e5810f688b583d4a0cd8f3f6837374a6c6840fac"
+  },
+  {
+    "file": "google-android-5.json.gz",
+    "sha256": "1f3db6fb6b835999e514a732e38c9ca17422a15bda24ce4cb2922dfff893ed1c"
+  },
+  {
+    "file": "google-android-6.json.gz",
+    "sha256": "dbfce0c8a5c6f2f99f4522efc5b620a7f4e521f7db9d2ac2b60369bed3cb2fa6"
+  },
+  {
+    "file": "google-android-7.json.gz",
+    "sha256": "adc33f48d9aa93085cd3a18cabf2609aa8bdd73d62f8761cd7168c3083093af6"
+  },
+  {
+    "file": "google-android-8.json.gz",
+    "sha256": "ce9d267a2cefae9036922181dd867f404bebaa03768d98514526bf255ff238b4"
+  },
+  {
+    "file": "google-android-9.json.gz",
+    "sha256": "3a4bc865a0d8d35247c162445dce1fda4eb29145887f83a8645c65a1fd7559b1"
+  },
+  {
+    "file": "google-android-a.json.gz",
+    "sha256": "0a998a4abf5b31ecc669be0513f3fb799f8a4f4bc7b223cf5508157c7afc1c31"
+  },
+  {
+    "file": "google-android-b.json.gz",
+    "sha256": "1d649b1be1a9b158c0fd9a1c2d059e7a50351352ae50eeafaef56dd1e989080e"
+  },
+  {
+    "file": "google-android-c.json.gz",
+    "sha256": "ce9204d935766f075069ff73ae2c4c6d1dd06e7309249adc6d380778d2660f87"
+  },
+  {
+    "file": "google-android-d.json.gz",
+    "sha256": "fa2dde993708aae2ad46b838203861440a00e864880385bfa36d0c8c02df904f"
+  },
+  {
+    "file": "google-android-e.json.gz",
+    "sha256": "c2bcc066860b6c36cc690bc05cabc07e2139eb62c2bf140f5b2357bd399020d2"
+  },
+  {
+    "file": "google-android-f.json.gz",
+    "sha256": "09866999a8aa7606a3a94ee76df3c5f8a12b4e6f671c180cb7066d173e6d4561"
+  },
+  {
     "file": "google-fonts-0.json.gz",
     "sha256": "a4c7575ce592e1700408071269d4149a4a3cf913a8e5292aedfd556bb52d87a1"
   },
