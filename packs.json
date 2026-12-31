@@ -1508,6 +1508,70 @@
     "sha256": "bc4559c2601cf3b75925ddb58b4403f5464b97311b461b3bbe365a3ba2a1be3f"
   },
   {
+    "file": "open-vsx-0.json.gz",
+    "sha256": "1a35bb11dbff88dce7f18e6e2d6ab3017e6ff09a8f8b5fcb397977da51511218"
+  },
+  {
+    "file": "open-vsx-1.json.gz",
+    "sha256": "8dcf065d075fdc68e552cfaa6990225cb127be8892d56016f5c924899a536acc"
+  },
+  {
+    "file": "open-vsx-2.json.gz",
+    "sha256": "e6fb45b44a0be819b9e9174c06963d2f4d2ed8d0dccecfed31115085544e8611"
+  },
+  {
+    "file": "open-vsx-3.json.gz",
+    "sha256": "331e922befadfc650b3975237f8e5ec80d38825e453fa80e6de1fa7bc2cdcddd"
+  },
+  {
+    "file": "open-vsx-4.json.gz",
+    "sha256": "5c3fe6c256d6b2342176fc2fa611619e6772346ae473b50b5b0eca1d744fa8aa"
+  },
+  {
+    "file": "open-vsx-5.json.gz",
+    "sha256": "2cc8cb1831cb3ad57f8b4bf0d0f71bc147a516dde3d61812a99210b25f75c67d"
+  },
+  {
+    "file": "open-vsx-6.json.gz",
+    "sha256": "a70ab402c2b2e426e1c4534eaba707f0965ae8410c59a4a9a4cdd166a52bbe0a"
+  },
+  {
+    "file": "open-vsx-7.json.gz",
+    "sha256": "dc803f2df5a298d68de7ac3d56b534f01691d3dc5325bc5ac01fb0fc68fd30a5"
+  },
+  {
+    "file": "open-vsx-8.json.gz",
+    "sha256": "bb08ab25f1c7bfca7957a97fc6b884f868ad030455d1997bc84be2087344c828"
+  },
+  {
+    "file": "open-vsx-9.json.gz",
+    "sha256": "4a5a22e4d54d5e5f516ecc281cc75bbe86a1c0c57f414a29387b1a7b4b97b128"
+  },
+  {
+    "file": "open-vsx-a.json.gz",
+    "sha256": "976b56205fe06d01b52fe9210c4673b3ebfec5b59c113c87571d5f481b4ab114"
+  },
+  {
+    "file": "open-vsx-b.json.gz",
+    "sha256": "a0c3e68595aa8be5498e24927e0b135ebcad790f0c24542a9a5ac8350ef7dc49"
+  },
+  {
+    "file": "open-vsx-c.json.gz",
+    "sha256": "fe9af3a82abc167c607cf848c4ed46db7144fe71c2a620faa445d0be9f2f80b3"
+  },
+  {
+    "file": "open-vsx-d.json.gz",
+    "sha256": "526af88babd542cd5ac99b2c34d0b19baaa5b09760e130e94e7e25e6bee038d6"
+  },
+  {
+    "file": "open-vsx-e.json.gz",
+    "sha256": "a53f264d05cf22bef9aff940c7b1aa429a90f197231d401d4b2aa4945ccddf9f"
+  },
+  {
+    "file": "open-vsx-f.json.gz",
+    "sha256": "465bc5552b9eb03525e0429cdba7cef66e6a4cd09020024101ae1825d61773db"
+  },
+  {
     "file": "openalex-ai.json.gz",
     "sha256": "13e13e6e603d7d358231d3224111398ead108bb79f3f665d7c9f3c88165defce"
   },
