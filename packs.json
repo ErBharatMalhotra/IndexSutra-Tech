@@ -1761,11 +1761,19 @@
   },
   {
     "file": "openstax-business.json.gz",
-    "sha256": "625076908bb03b5d6c47a91ce937c3dd71f143f23b9b3d2b3a72679a886018dc"
+    "sha256": "def2dd3adf538751006030721660ef6daaa8896f4b492019e9244f825f44f1aa"
+  },
+  {
+    "file": "openstax-data.json.gz",
+    "sha256": "12698ec653ebbf151deb64f6dd9d7e5e7e0697ec4bc2773649fde31ee36619d9"
   },
   {
     "file": "openstax-development.json.gz",
-    "sha256": "d15dec21171ead55fe786030e8ab2d225db2dc278bb6a0186ca9810eda1e8c1c"
+    "sha256": "4fadd78af8d0e214b90c67f87e0cd89d0c174234134155be6be9ae9d9083e45e"
+  },
+  {
+    "file": "openstax-finance.json.gz",
+    "sha256": "651511af77154f028bf7ce67ffb1f749c5dd813841fb422a44e3785c3eee074c"
   },
   {
     "file": "pypi-00.json.gz",
