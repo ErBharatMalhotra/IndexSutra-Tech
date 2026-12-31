@@ -1548,6 +1548,70 @@
     "sha256": "717793d4172b803800bd044919ba065bd5c6eb35ffc271688c85196c59719531"
   },
   {
+    "file": "obsidian-plugins-0.json.gz",
+    "sha256": "2dd517307a9466cc64d852246431e82227d09393168bcee148b1af0684a67d01"
+  },
+  {
+    "file": "obsidian-plugins-1.json.gz",
+    "sha256": "11bab35250b86bbc20f62eb2c5ac4ccb5ac8e4101072099339e9bccda85abe9e"
+  },
+  {
+    "file": "obsidian-plugins-2.json.gz",
+    "sha256": "d0b6a5238b51e8eb2a41d7130975fdbd84489f28ff436563e407323c7451c685"
+  },
+  {
+    "file": "obsidian-plugins-3.json.gz",
+    "sha256": "45cf5fdbf0201d915fb62ba08578a51878a1e169e7eaa2440f7713df9321a8b0"
+  },
+  {
+    "file": "obsidian-plugins-4.json.gz",
+    "sha256": "2e3f127ca95a7de6ed542ddb43da052fcace2e28f2fb2485711f9857ff02f2ad"
+  },
+  {
+    "file": "obsidian-plugins-5.json.gz",
+    "sha256": "b87135d093cef90ff9ae267acbebd5a19200a1e36b7fcf006b642d9f9436d621"
+  },
+  {
+    "file": "obsidian-plugins-6.json.gz",
+    "sha256": "ea0b5d1a31b57f4670f897b9f3f010c52e6a13586192a717aec63f2ff2fa2562"
+  },
+  {
+    "file": "obsidian-plugins-7.json.gz",
+    "sha256": "0fd1c3c6194c741d0568b6c51c3e01c66622a5bc71eb80f9585b449c1af8dd23"
+  },
+  {
+    "file": "obsidian-plugins-8.json.gz",
+    "sha256": "68f24a61063931ed36498986d0014ff6dc64184e146080654284e06c13cd2624"
+  },
+  {
+    "file": "obsidian-plugins-9.json.gz",
+    "sha256": "a095755e2ed7c33c515b8c5ed06b2b4d9b578602051ed9273563704635ced8d6"
+  },
+  {
+    "file": "obsidian-plugins-a.json.gz",
+    "sha256": "8dd8720aebe558e5c7d8857e6aa287031ecc29e2217ec3a318c6cdea45b468b9"
+  },
+  {
+    "file": "obsidian-plugins-b.json.gz",
+    "sha256": "c9788f5ae1d26405d7cc2aa99cb308059a9e1011cd54f8ebfe062d276fc6411f"
+  },
+  {
+    "file": "obsidian-plugins-c.json.gz",
+    "sha256": "97042a42f3da45335e470dab2fb22b57864d4562f26b675040e73621554f6b01"
+  },
+  {
+    "file": "obsidian-plugins-d.json.gz",
+    "sha256": "8c8458ee52aedbce427125d10e50c0dba4d50d66d85bd56e01288ab8ab5f164c"
+  },
+  {
+    "file": "obsidian-plugins-e.json.gz",
+    "sha256": "937484042c5839aa9d22627af7962dafcd9ac44803179b850da47d59d39f0cc4"
+  },
+  {
+    "file": "obsidian-plugins-f.json.gz",
+    "sha256": "f8b487f4b780a9a1c089b49fc509d5f8e0888e8539e14136377990cea4c7aa9c"
+  },
+  {
     "file": "olwork-ai.json.gz",
     "sha256": "f5bd2e502e1b3adbf3d3e3e701c83faaa9cdb3493417b4f8a5591af4b8d35449"
   },
