@@ -2808,6 +2808,22 @@
     "sha256": "72f8ec6110689a4489b91c422d22118bd03a1665b3d658389847c13e1f0c7ca1"
   },
   {
+    "file": "smithsonian-chndm-04.json.gz",
+    "sha256": "ef63a58178060cbdc97768d9ebde87493f62593eb4059bc02615f7cbeb22bc6d"
+  },
+  {
+    "file": "smithsonian-chndm-05.json.gz",
+    "sha256": "910e630f37d82581079fcfbb9086c3cc3aaabb995226c2fca97c8234558cd568"
+  },
+  {
+    "file": "smithsonian-chndm-06.json.gz",
+    "sha256": "034b63c0abe4fbdcc4dcff11a1d68b9fe2480b2d053f95b72d23366a7caf4d49"
+  },
+  {
+    "file": "smithsonian-chndm-07.json.gz",
+    "sha256": "581eb9604eb2b2a1002ed2d7de81efdd3c819d89300cfb70c98bb87291ede178"
+  },
+  {
     "file": "socrata-ai.json.gz",
     "sha256": "c6283f235600d2a7ec005bd0df6d73e8a8ec48addd317c38c7316feccb12dfaf"
   },
