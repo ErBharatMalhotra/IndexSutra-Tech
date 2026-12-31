@@ -1760,6 +1760,14 @@
     "sha256": "8b5f9d6974adc8782d3116166a89ead35edfdedb055fc76c0a9bf3fc67e525ba"
   },
   {
+    "file": "openstax-business.json.gz",
+    "sha256": "625076908bb03b5d6c47a91ce937c3dd71f143f23b9b3d2b3a72679a886018dc"
+  },
+  {
+    "file": "openstax-development.json.gz",
+    "sha256": "d15dec21171ead55fe786030e8ab2d225db2dc278bb6a0186ca9810eda1e8c1c"
+  },
+  {
     "file": "pypi-00.json.gz",
     "sha256": "513888d45b07264c3d7ccf1fa38ae83fdbaf72377994cebfd8b64ca52eaa656c"
   },
