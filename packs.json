@@ -956,6 +956,26 @@
     "sha256": "1bafbadb55e4f1bef65dbc11a52496bbc5225bb9235102d01b38998e697b22f1"
   },
   {
+    "file": "ha-integrations-ai.json.gz",
+    "sha256": "d35785bd42d41958087f9f1e25f6bdeeb4bfbe13011f99ce6c786885a4d66af1"
+  },
+  {
+    "file": "ha-integrations-infrastructure.json.gz",
+    "sha256": "1e2b61da450b7796d80e5676635b725bf1c66ebac30a23df0f0f26b9a54e8ccd"
+  },
+  {
+    "file": "ha-integrations-mobile.json.gz",
+    "sha256": "4fdd2d36b99133249daf58f8d5f63ac0650edbe307c20f1fb1fe5a1f8ac985b7"
+  },
+  {
+    "file": "ha-integrations-productivity.json.gz",
+    "sha256": "cc29b9d60de980e1f3ccb5f90e9c33499aef50c70e92da562b87516ca6dd964f"
+  },
+  {
+    "file": "ha-integrations-security.json.gz",
+    "sha256": "b15d096e486531611c944543778503f8ea301652ca5cac99e076dbd68036f77a"
+  },
+  {
     "file": "hf-datasets-0.json.gz",
     "sha256": "5e7130bb2b0d2541035d3e2f22800eb2d8f4c49c94dc4a42ac2ff1bcf974c6c1"
   },
