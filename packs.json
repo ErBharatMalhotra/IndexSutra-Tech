@@ -2728,6 +2728,14 @@
     "sha256": "d8fd7e420b9ad7edf42605e36ede13d0d7f5343401bc55a806890e3b6a7401b2"
   },
   {
+    "file": "smithsonian-chndm-00.json.gz",
+    "sha256": "f1f97b8af6542da879462e033c88465c976ed3a2b9706208bc90950d452ce2e1"
+  },
+  {
+    "file": "smithsonian-chndm-01.json.gz",
+    "sha256": "5a8411c3092968eb15e917fe667defe843de2638f87726f934638287761ab70e"
+  },
+  {
     "file": "socrata-ai.json.gz",
     "sha256": "c6283f235600d2a7ec005bd0df6d73e8a8ec48addd317c38c7316feccb12dfaf"
   },
