@@ -920,6 +920,70 @@
     "sha256": "843d9015cdc8e2c78f365f9e21cae69dd99668a51bae2da3535a890349ed81bc"
   },
   {
+    "file": "firebase-0.json.gz",
+    "sha256": "31bbd0f12d6f1a25de6b1bf22d63e4af6ce1f3110962fd85e5df0296aeba598f"
+  },
+  {
+    "file": "firebase-1.json.gz",
+    "sha256": "47f8312a431551d1c2a736c2cb24b51f2c692b8d8887d6ee351e5d503ed11f4b"
+  },
+  {
+    "file": "firebase-2.json.gz",
+    "sha256": "927986e8553877535a6b7e9c9b375396371c40006f8a57d3b510e02a71a29f9d"
+  },
+  {
+    "file": "firebase-3.json.gz",
+    "sha256": "4a3f248a1f350301ad43ab708a8b11b3b3b66e9ac5af0727f90a234d08d794dc"
+  },
+  {
+    "file": "firebase-4.json.gz",
+    "sha256": "4e255c23197de2c6b3c6d2f3ab97444eb00dfce4f2b56a4eea0330c9f365e8ca"
+  },
+  {
+    "file": "firebase-5.json.gz",
+    "sha256": "8eebb8d643d9d637a62b0391ed78eee4191006faf79f6c552846468d0410d618"
+  },
+  {
+    "file": "firebase-6.json.gz",
+    "sha256": "0711317f91b158e76af2450b756ad2c57fc3b4d9ea5645469955269a988ba7be"
+  },
+  {
+    "file": "firebase-7.json.gz",
+    "sha256": "7f9a1d338b5597e322e3f0fa50280d491513f8b2125a27313dd5e92d0527699b"
+  },
+  {
+    "file": "firebase-8.json.gz",
+    "sha256": "de8ed5fc8be1c41d876bf76e39d00b9b8e30c36475ed13f81ae405fee53b8190"
+  },
+  {
+    "file": "firebase-9.json.gz",
+    "sha256": "8259421c42486e659bdccbb1068c8c1a6b2ab1ad27fb70b4ebb66b28206f1e2d"
+  },
+  {
+    "file": "firebase-a.json.gz",
+    "sha256": "bc5ede5f7beec45005941e4c6695c7164ef8e91a5f9a5980a4a172e8e831bb48"
+  },
+  {
+    "file": "firebase-b.json.gz",
+    "sha256": "5bd631650e532efb223f187f4f7a45ff2d96b3c61950502d871e04b8ee72076d"
+  },
+  {
+    "file": "firebase-c.json.gz",
+    "sha256": "139b81557227d70dce29baa41869551c80fa88ec76e8c29b3073634ed81599fc"
+  },
+  {
+    "file": "firebase-d.json.gz",
+    "sha256": "b1b8b6b0585bcb062bef7e5d708a83ae59f445211d26b7c9cc394be954b00083"
+  },
+  {
+    "file": "firebase-e.json.gz",
+    "sha256": "d52f8665b7ce8dcda42c898ba98cb27b1b86e26f617497d0ebb51da7fff707e4"
+  },
+  {
+    "file": "firebase-f.json.gz",
+    "sha256": "d206436d238fcf9b462c72fdf8bf816095fc8634b377f39f66403bfa5b0541ef"
+  },
+  {
     "file": "flathub-design.json.gz",
     "sha256": "a5c594a636ba871805a1287749d99c308dd3a05d7313be7487a05c5c624c2f00"
   },
