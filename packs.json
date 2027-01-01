@@ -1532,6 +1532,10 @@
     "sha256": "0813ffcb148bb52a80cb6a51b121a22d66d4faf6eb0993d3725a0464c2712ab2"
   },
   {
+    "file": "nist-800-53-controls.json.gz",
+    "sha256": "81119b9b54f3d2dd2a948b4530049f79f297e94ab5dd42b40bf3d75c3befc3fb"
+  },
+  {
     "file": "npm-ai.json.gz",
     "sha256": "9dc395f485daa23bad72984668e54a6f571218ffeb3df8eb9ac72e37a4ae5b29"
   },
