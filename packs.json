@@ -904,6 +904,18 @@
     "sha256": "e0ec2c3cc5e7d13e1581b87df5ef3bfc8aeed5320a9e4199ee1fb48210c3fbca"
   },
   {
+    "file": "epmc-ai.json.gz",
+    "sha256": "40c86961bab4e7142d0530b4ebe74892bec215556a6cd03a24bffbf273f6acc5"
+  },
+  {
+    "file": "epmc-data.json.gz",
+    "sha256": "572461fbac52a13971d8805cbca2ba4688c988ce31787b6989cf6214377f8f5a"
+  },
+  {
+    "file": "epmc-finance.json.gz",
+    "sha256": "2d183827c5bdd8787edc84686e36ef1b78c3bc79efc5788e57ca498e69a37a90"
+  },
+  {
     "file": "fdroid-design.json.gz",
     "sha256": "47f23aea08c1e8e1a7e7af1ec271dad1d0ac7e04fd4d42929f2c47026f24e833"
   },
