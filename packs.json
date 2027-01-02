@@ -1376,6 +1376,14 @@
     "sha256": "dc21f25c16c713c2a6e2624ae1952acc11d849bbe386ee0d60e40a415c3ecc6b"
   },
   {
+    "file": "iana-protocol-development.json.gz",
+    "sha256": "ca4e1a9113dedd44af3808fc009e6d1877a09a895180fe301fb728eda7942fd1"
+  },
+  {
+    "file": "iana-protocol-infrastructure.json.gz",
+    "sha256": "be99e35830cc201e52ced88f0cc177e65f7fa5eb9a73c3e55464ff72b1d14a6c"
+  },
+  {
     "file": "iana-services.json.gz",
     "sha256": "bc75c3627f0a27254f7e0aeaa050313fd495fd29e5a00b450338a0b7169c5a9d"
   },
