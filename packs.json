@@ -1557,15 +1557,15 @@
   },
   {
     "file": "naics-business.json.gz",
-    "sha256": "f0e52465c708d906415d8f0eeb3c779c0220bb6c9ff807766eb33abeb9326f48"
+    "sha256": "bcabfe09f309b9a1e7151cca5ed865c1b5a2fe177c70597aabe117edc25e99d8"
   },
   {
     "file": "naics-finance.json.gz",
-    "sha256": "9ec9b013a868189468bde92b1451234f078dd7b0e96d0de39eaf3f9dc270b5ae"
+    "sha256": "34e7efef67aaa836b4c3958d592dce6dc8bfa236ebf9a8bbe93201117e67ae30"
   },
   {
     "file": "naics-infrastructure.json.gz",
-    "sha256": "5b59201cc52341bffbd25646fd0123717a5d5a8f0027d4d76cf0e64dda2b2856"
+    "sha256": "84cf452a8731cd1b9a90ad6f61be66cbcd35c9e8e7110db78e83f00341600747"
   },
   {
     "file": "nist-800-53-controls.json.gz",
