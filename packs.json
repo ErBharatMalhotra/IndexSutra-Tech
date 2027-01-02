@@ -1376,6 +1376,10 @@
     "sha256": "dc21f25c16c713c2a6e2624ae1952acc11d849bbe386ee0d60e40a415c3ecc6b"
   },
   {
+    "file": "iana-services.json.gz",
+    "sha256": "bc75c3627f0a27254f7e0aeaa050313fd495fd29e5a00b450338a0b7169c5a9d"
+  },
+  {
     "file": "ietf-rfc-data.json.gz",
     "sha256": "d529a261067a23ba90f2b138a08d622ce6c06b6d57d7959829b6f94443577c04"
   },
