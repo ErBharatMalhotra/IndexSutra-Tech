@@ -1893,23 +1893,23 @@
   },
   {
     "file": "onet-business.json.gz",
-    "sha256": "9ab30096c49a360ece7d394b777c0d379bb15a40c4c56185f5c63b5175213bbc"
+    "sha256": "3848012310a255f30133b00bb717ffd9e44203328d167f986000e8101217b35e"
   },
   {
     "file": "onet-development.json.gz",
-    "sha256": "c53b6d7569f99cec44a76a42ba45372e57f0e2ecf97278b46909c071df94b3c7"
+    "sha256": "ae14abd522dd670fcc1986b19c57eb7eba89f982b2ecb0de2e4d32d4ada8a43e"
   },
   {
     "file": "onet-finance.json.gz",
-    "sha256": "ce61b56cc6aa72f11f68453b7214ada2fd990f2784538502c08a5aa49ccf3e1e"
+    "sha256": "1dbb216f7727882edcb33985abbce707b2112004551ebbf0462f1a1973c95251"
   },
   {
     "file": "onet-infrastructure.json.gz",
-    "sha256": "8e7a1ca12d76431620a215b7844cc8ee39498d7f3ccbdc3bf0227d195d996133"
+    "sha256": "7cb9ac99c766c4bf614c1c064380e03ed9a8e7160496d157f89d7f7595a4f5c4"
   },
   {
     "file": "onet-productivity.json.gz",
-    "sha256": "220505d4ba56a84ffafdd72dfa51a5c4569f6ba048ffe58df8a5bb436bea8a40"
+    "sha256": "f37f301cc7d774443b43dafb349326527a2a5812b8a6876d7a9218d064e98f25"
   },
   {
     "file": "open-vsx-0.json.gz",
