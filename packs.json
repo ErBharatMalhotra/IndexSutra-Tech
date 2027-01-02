@@ -1892,6 +1892,26 @@
     "sha256": "bc4559c2601cf3b75925ddb58b4403f5464b97311b461b3bbe365a3ba2a1be3f"
   },
   {
+    "file": "onet-business.json.gz",
+    "sha256": "9ab30096c49a360ece7d394b777c0d379bb15a40c4c56185f5c63b5175213bbc"
+  },
+  {
+    "file": "onet-development.json.gz",
+    "sha256": "c53b6d7569f99cec44a76a42ba45372e57f0e2ecf97278b46909c071df94b3c7"
+  },
+  {
+    "file": "onet-finance.json.gz",
+    "sha256": "ce61b56cc6aa72f11f68453b7214ada2fd990f2784538502c08a5aa49ccf3e1e"
+  },
+  {
+    "file": "onet-infrastructure.json.gz",
+    "sha256": "8e7a1ca12d76431620a215b7844cc8ee39498d7f3ccbdc3bf0227d195d996133"
+  },
+  {
+    "file": "onet-productivity.json.gz",
+    "sha256": "220505d4ba56a84ffafdd72dfa51a5c4569f6ba048ffe58df8a5bb436bea8a40"
+  },
+  {
     "file": "open-vsx-0.json.gz",
     "sha256": "1a35bb11dbff88dce7f18e6e2d6ab3017e6ff09a8f8b5fcb397977da51511218"
   },
