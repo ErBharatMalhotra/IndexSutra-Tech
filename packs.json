@@ -1556,6 +1556,18 @@
     "sha256": "0813ffcb148bb52a80cb6a51b121a22d66d4faf6eb0993d3725a0464c2712ab2"
   },
   {
+    "file": "naics-business.json.gz",
+    "sha256": "f0e52465c708d906415d8f0eeb3c779c0220bb6c9ff807766eb33abeb9326f48"
+  },
+  {
+    "file": "naics-finance.json.gz",
+    "sha256": "9ec9b013a868189468bde92b1451234f078dd7b0e96d0de39eaf3f9dc270b5ae"
+  },
+  {
+    "file": "naics-infrastructure.json.gz",
+    "sha256": "5b59201cc52341bffbd25646fd0123717a5d5a8f0027d4d76cf0e64dda2b2856"
+  },
+  {
     "file": "nist-800-53-controls.json.gz",
     "sha256": "81119b9b54f3d2dd2a948b4530049f79f297e94ab5dd42b40bf3d75c3befc3fb"
   },
